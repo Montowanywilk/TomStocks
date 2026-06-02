@@ -1,0 +1,1705 @@
+area,ticker,interval,signal,candles_from_last
+sp500,CNP,1d,,
+sp500,UAL,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'hammer']","[295, 291, 243, 86, 62]"
+sp500,NTAP,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[878, 458, 316, 135]"
+sp500,PNC,1d,['inverted_hammer'],[57]
+sp500,DHI,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[369, 362, 327, 46]"
+sp500,ADSK,1d,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[930, 543, 314, 311, 37]"
+sp500,ROL,1d,"['inverted_hammer', 'inverted_hammer']","[686, 4]"
+sp500,BG,1d,,
+sp500,FTV,1d,,
+sp500,ECL,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[145, 60, 57, 52, 21]"
+sp500,DAL,1d,"['hammer', 'hammer', 'engulfing', 'hammer', 'inverted_hammer']","[291, 62, 60, 58, 57]"
+sp500,KR,1d,,
+sp500,HD,1d,"['hammer', 'hammer']","[60, 24]"
+sp500,LULU,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer, rebound', 'engulfing']","[596, 311, 238, 186, 55]"
+sp500,MA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[310, 172, 94]"
+sp500,HSY,1d,,
+sp500,GOOG,1d,"['inverted_hammer', 'inverted_hammer', 'piercing_line', 'hammer']","[458, 292, 290, 78]"
+sp500,GRMN,1d,['piercing_line'],[290]
+sp500,ODFL,1d,"['inverted_hammer', 'hammer']","[526, 436]"
+sp500,LH,1d,,
+sp500,CBRE,1d,"['hammer', 'hammer', 'engulfing', 'hammer', 'hammer']","[650, 145, 144, 143, 2]"
+sp500,IVZ,1d,,
+sp500,IBKR,1d,['hammer'],[131]
+sp500,SOLV,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[172, 145, 83, 60, 57]"
+sp500,FAST,1d,,
+sp500,INCY,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'engulfing']","[679, 669, 664, 457, 302]"
+sp500,SO,1d,,
+sp500,TDY,1d,"['hammer', 'engulfing']","[941, 777]"
+sp500,KO,1d,,
+sp500,AES,1d,['inverted_hammer'],[144]
+sp500,NRG,1d,"['inverted_hammer', 'hammer']","[16, 10]"
+sp500,PFG,1d,,
+sp500,VST,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[319, 311, 153, 131, 11]"
+sp500,ACN,1d,"['inverted_hammer', 'piercing_line', 'hammer']","[458, 80, 28]"
+sp500,STT,1d,,
+sp500,T,1d,,
+sp500,INTC,1d,"['hammer', 'hammer', 'rebound', 'hammer']","[459, 458, 435, 210]"
+sp500,EMR,1d,"['hammer', 'engulfing']","[54, 49]"
+sp500,APD,1d,['hammer'],[2]
+sp500,GEV,1d,,
+sp500,RMD,1d,"['inverted_hammer', 'hammer']","[189, 22]"
+sp500,ARE,1d,"['inverted_hammer', 'hammer']","[147, 42]"
+sp500,BXP,1d,"['inverted_hammer', 'hammer']","[87, 60]"
+sp500,BK,1d,,
+sp500,ALL,1d,,
+sp500,CMG,1d,"['hammer', 'hammer', 'inverted_hammer', 'engulfing', 'hammer']","[320, 187, 148, 144, 141]"
+sp500,ADI,1d,"['inverted_hammer', 'piercing_line', 'engulfing']","[604, 290, 60]"
+sp500,SLB,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[290, 175, 62]"
+sp500,IEX,1d,"['hammer', 'inverted_hammer', 'inverted_hammer']","[60, 53, 52]"
+sp500,DTE,1d,,
+sp500,GEHC,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[651, 398, 288, 21]"
+sp500,MKC,1d,,
+sp500,HLT,1d,"['hammer', 'inverted_hammer', 'inverted_hammer']","[311, 292, 290]"
+sp500,PTC,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[682, 500, 328, 295, 147]"
+sp500,GPN,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[807, 146, 145]"
+sp500,KMI,1d,,
+sp500,TPR,1d,"['inverted_hammer', 'inverted_hammer']","[291, 12]"
+sp500,AMD,1d,"['hammer', 'inverted_hammer', 'engulfing', 'piercing_line', 'hammer']","[940, 920, 458, 314, 131]"
+sp500,CTAS,1d,,
+sp500,CPAY,1d,"['inverted_hammer', 'hammer', 'engulfing', 'hammer', 'hammer']","[651, 493, 361, 210, 205]"
+sp500,CPRT,1d,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[932, 361, 356, 311, 252]"
+sp500,MSI,1d,['engulfing'],[14]
+sp500,TTD,1d,"['hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'rebound']","[116, 86, 84, 81, 53]"
+sp500,RVTY,1d,"['inverted_hammer', 'hammer', 'hammer']","[702, 652, 210]"
+sp500,XEL,1d,,
+sp500,LUV,1d,,
+sp500,AMGN,1d,,
+sp500,IFF,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[707, 572, 323, 52]"
+sp500,HRL,1d,['engulfing'],[35]
+sp500,POOL,1d,['inverted_hammer'],[486]
+sp500,PEG,1d,,
+sp500,FDS,1d,,
+sp500,ED,1d,,
+sp500,BEN,1d,,
+sp500,ETN,1d,"['hammer', 'inverted_hammer']","[338, 292]"
+sp500,HSIC,1d,"['engulfing', 'inverted_hammer', 'hammer', 'hammer', 'inverted_hammer']","[643, 548, 493, 432, 211]"
+sp500,KHC,1d,['inverted_hammer'],[92]
+sp500,GLW,1d,['inverted_hammer'],[310]
+sp500,VTRS,1d,['inverted_hammer'],[317]
+sp500,BA,1d,"['engulfing', 'hammer', 'engulfing', 'hammer', 'hammer']","[555, 311, 309, 64, 52]"
+sp500,TEL,1d,,
+sp500,CMI,1d,['inverted_hammer'],[710]
+sp500,AAPL,1d,"['inverted_hammer', 'inverted_hammer']","[395, 257]"
+sp500,WM,1d,"['inverted_hammer', 'hammer', 'hammer']","[290, 32, 16]"
+sp500,XYL,1d,,
+sp500,JBL,1d,"['hammer, engulfing', 'hammer', 'engulfing', 'hammer', 'hammer']","[311, 291, 290, 197, 189]"
+sp500,WTW,1d,"['hammer', 'inverted_hammer', 'piercing_line']","[277, 146, 21]"
+sp500,ROST,1d,['inverted_hammer'],[301]
+sp500,NOW,1d,"['hammer', 'inverted_hammer', 'hammer', 'engulfing', 'inverted_hammer']","[141, 93, 86, 79, 28]"
+sp500,NOC,1d,,
+sp500,USB,1d,"['inverted_hammer', 'hammer']","[57, 12]"
+sp500,CPB,1d,,
+sp500,EQT,1d,"['hammer', 'hammer']","[116, 18]"
+sp500,IP,1d,,
+sp500,WSM,1d,"['inverted_hammer', 'hammer']","[458, 58]"
+sp500,META,1d,"['hammer', 'engulfing', 'hammer', 'inverted_hammer', 'hammer']","[314, 290, 168, 144, 141]"
+sp500,MOS,1d,,
+sp500,BLDR,1d,"['hammer', 'inverted_hammer', 'hammer', 'engulfing', 'inverted_hammer']","[349, 62, 61, 60, 21]"
+sp500,PAYX,1d,,
+sp500,PSX,1d,,
+sp500,SYK,1d,"['inverted_hammer', 'inverted_hammer']","[210, 52]"
+sp500,MAS,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing']","[290, 148, 60]"
+sp500,MCHP,1d,"['inverted_hammer', 'hammer']","[205, 141]"
+sp500,SYF,1d,"['piercing_line', 'inverted_hammer']","[290, 98]"
+sp500,DVN,1d,['hammer'],[18]
+sp500,HCA,1d,"['inverted_hammer', 'engulfing', 'hammer']","[215, 214, 49]"
+sp500,NI,1d,,
+sp500,PLTR,1d,"['hammer', 'hammer', 'hammer', 'hammer']","[459, 131, 92, 37]"
+sp500,HOOD,1d,"['inverted_hammer', 'engulfing', 'hammer', 'inverted_hammer', 'rebound']","[773, 772, 291, 93, 24]"
+sp500,KKR,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'piercing_line']","[311, 172, 168, 85, 65]"
+sp500,CNC,1d,"['inverted_hammer', 'engulfing', 'inverted_hammer', 'hammer', 'engulfing']","[555, 227, 56, 49, 47]"
+sp500,PRU,1d,,
+sp500,LDOS,1d,"['hammer', 'hammer']","[19, 17]"
+sp500,BRO,1d,"['inverted_hammer', 'hammer', 'inverted_hammer']","[146, 77, 16]"
+sp500,WMB,1d,,
+sp500,DHR,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'inverted_hammer', 'hammer']","[906, 653, 652, 532, 28]"
+sp500,PG,1d,,
+sp500,KVUE,1d,,
+sp500,EPAM,1d,"['inverted_hammer', 'inverted_hammer', 'piercing_line', 'hammer', 'hammer']","[320, 314, 301, 208, 16]"
+sp500,MDLZ,1d,,
+sp500,LYV,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'engulfing']","[925, 807, 653, 311, 162]"
+sp500,KDP,1d,,
+sp500,DIS,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[458, 290, 175, 84]"
+sp500,VRSK,1d,['piercing_line'],[77]
+sp500,STX,1d,['inverted_hammer'],[458]
+sp500,BAC,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[458, 93, 69, 61, 60]"
+sp500,CVS,1d,"['inverted_hammer', 'hammer']","[147, 51]"
+sp500,WBD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[894, 892, 772, 349, 82]"
+sp500,CRM,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[458, 317, 203, 86, 38]"
+sp500,OTIS,1d,"['inverted_hammer', 'inverted_hammer']","[466, 397]"
+sp500,AWK,1d,,
+sp500,IT,1d,"['hammer', 'hammer', 'inverted_hammer', 'engulfing']","[807, 781, 204, 80]"
+sp500,KMB,1d,['hammer'],[44]
+sp500,PH,1d,"['inverted_hammer', 'inverted_hammer', 'piercing_line', 'inverted_hammer']","[522, 458, 290, 3]"
+sp500,AMT,1d,,
+sp500,APH,1d,,
+sp500,AEP,1d,,
+sp500,CB,1d,['inverted_hammer'],[2]
+sp500,DLTR,1d,"['inverted_hammer', 'rebound', 'hammer', 'inverted_hammer', 'hammer']","[440, 392, 167, 164, 38]"
+sp500,WDAY,1d,"['hammer', 'inverted_hammer', 'engulfing', 'hammer', 'rebound']","[295, 137, 82, 66, 48]"
+sp500,RCL,1d,['hammer'],[311]
+sp500,LHX,1d,"['inverted_hammer', 'hammer']","[290, 28]"
+sp500,FFIV,1d,"['inverted_hammer', 'hammer', 'engulfing', 'piercing_line', 'inverted_hammer']","[504, 498, 313, 290, 149]"
+sp500,CSCO,1d,,
+sp500,PFE,1d,,
+sp500,TRV,1d,"['inverted_hammer', 'inverted_hammer']","[94, 2]"
+sp500,ORLY,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[514, 395, 146, 114, 81]"
+sp500,TROW,1d,,
+sp500,CFG,1d,,
+sp500,TPL,1d,"['inverted_hammer', 'rebound', 'hammer', 'hammer', 'inverted_hammer']","[242, 206, 129, 116, 12]"
+sp500,EXC,1d,,
+sp500,NFLX,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer', 'rebound']","[131, 122, 102, 99, 83]"
+sp500,IRM,1d,,
+sp500,PYPL,1d,"['engulfing', 'hammer', 'inverted_hammer', 'hammer, engulfing', 'inverted_hammer']","[699, 133, 16, 15, 12]"
+sp500,VTR,1d,['inverted_hammer'],[290]
+sp500,AKAM,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'engulfing']","[503, 394, 387, 386, 319]"
+sp500,LMT,1d,,
+sp500,DE,1d,['inverted_hammer'],[290]
+sp500,AVGO,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing']","[676, 312, 290]"
+sp500,GNRC,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[707, 652, 459, 328, 291]"
+sp500,CF,1d,,
+sp500,TXT,1d,"['engulfing', 'engulfing', 'hammer', 'hammer', 'inverted_hammer']","[526, 361, 321, 212, 57]"
+sp500,AXP,1d,"['hammer', 'rebound', 'hammer', 'hammer']","[311, 291, 210, 96]"
+sp500,SRE,1d,['hammer'],[18]
+sp500,ALGN,1d,"['hammer', 'hammer, rebound', 'hammer', 'hammer', 'hammer']","[295, 291, 172, 169, 61]"
+sp500,TRMB,1d,"['hammer', 'inverted_hammer', 'rebound', 'hammer', 'engulfing']","[459, 307, 83, 17, 9]"
+sp500,CVX,1d,,
+sp500,OKE,1d,,
+sp500,ABNB,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[465, 459, 458, 295, 134]"
+sp500,TGT,1d,['inverted_hammer'],[133]
+sp500,CLX,1d,['hammer'],[24]
+sp500,WYNN,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[911, 907, 458, 290, 14]"
+sp500,CMS,1d,,
+sp500,DVA,1d,"['hammer', 'hammer', 'engulfing', 'engulfing']","[925, 810, 809, 95]"
+sp500,J,1d,,
+sp500,MS,1d,,
+sp500,AMAT,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[785, 385, 290, 200, 61]"
+sp500,MCO,1d,,
+sp500,DOV,1d,,
+sp500,RJF,1d,"['inverted_hammer', 'hammer', 'engulfing']","[148, 76, 3]"
+sp500,ITW,1d,"['inverted_hammer', 'hammer']","[290, 10]"
+sp500,VICI,1d,,
+sp500,O,1d,,
+sp500,HWM,1d,['piercing_line'],[290]
+sp500,XOM,1d,,
+sp500,BSX,1d,"['rebound', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[58, 40, 24, 19, 3]"
+sp500,NTRS,1d,['inverted_hammer'],[290]
+sp500,EXR,1d,['inverted_hammer'],[49]
+sp500,CSGP,1d,"['inverted_hammer', 'hammer', 'hammer, engulfing', 'inverted_hammer', 'inverted_hammer']","[100, 98, 74, 66, 14]"
+sp500,FSLR,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[594, 584, 583, 482, 66]"
+sp500,SBAC,1d,,
+sp500,TAP,1d,"['inverted_hammer', 'inverted_hammer']","[268, 2]"
+sp500,SCHW,1d,"['hammer', 'hammer']","[76, 4]"
+sp500,INVH,1d,['inverted_hammer'],[211]
+sp500,ON,1d,"['engulfing', 'piercing_line', 'rebound', 'engulfing', 'engulfing']","[529, 348, 315, 290, 60]"
+sp500,FTNT,1d,"['hammer', 'inverted_hammer', 'hammer', 'engulfing', 'hammer']","[940, 458, 311, 290, 206]"
+sp500,RL,1d,"['inverted_hammer', 'inverted_hammer']","[144, 11]"
+sp500,MET,1d,"['inverted_hammer', 'inverted_hammer']","[396, 57]"
+sp500,PLD,1d,,
+sp500,GL,1d,"['inverted_hammer', 'hammer']","[146, 145]"
+sp500,NUE,1d,,
+sp500,TSLA,1d,"['engulfing', 'inverted_hammer', 'engulfing', 'hammer', 'hammer']","[582, 329, 316, 307, 40]"
+sp500,MAR,1d,"['inverted_hammer', 'hammer']","[290, 61]"
+sp500,KEYS,1d,"['hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[820, 783, 701, 555, 314]"
+sp500,ELV,1d,['hammer'],[66]
+sp500,TYL,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'hammer']","[707, 491, 277, 193, 38]"
+sp500,VMC,1d,"['inverted_hammer', 'hammer']","[145, 60]"
+sp500,ABT,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[306, 132, 29, 28]"
+sp500,KIM,1d,,
+sp500,EME,1d,"['hammer', 'hammer']","[131, 62]"
+sp500,DUK,1d,,
+sp500,AIZ,1d,,
+sp500,EA,1d,,
+sp500,SHW,1d,"['inverted_hammer', 'hammer', 'engulfing', 'hammer', 'hammer']","[529, 61, 60, 52, 24]"
+sp500,MRNA,1d,"['hammer', 'hammer', 'hammer', 'engulfing', 'hammer']","[484, 431, 295, 290, 189]"
+sp500,ES,1d,,
+sp500,SPG,1d,['hammer'],[57]
+sp500,DELL,1d,"['inverted_hammer', 'inverted_hammer', 'piercing_line', 'hammer', 'inverted_hammer']","[334, 314, 290, 141, 135]"
+sp500,FOX,1d,['engulfing'],[73]
+sp500,LEN,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[398, 362, 176, 112, 52]"
+sp500,FITB,1d,,
+sp500,RSG,1d,"['inverted_hammer', 'hammer']","[49, 32]"
+sp500,NDSN,1d,,
+sp500,JCI,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[671, 311, 310, 100]"
+sp500,EXE,1d,['inverted_hammer'],[32]
+sp500,AFL,1d,,
+sp500,TSCO,1d,,
+sp500,IBM,1d,['hammer'],[28]
+sp500,BR,1d,"['hammer', 'rebound', 'hammer']","[76, 46, 43]"
+sp500,CDW,1d,,
+sp500,PWR,1d,"['hammer', 'hammer', 'engulfing', 'inverted_hammer']","[674, 667, 665, 604]"
+sp500,TKO,1d,['inverted_hammer'],[563]
+sp500,FDX,1d,"['inverted_hammer', 'inverted_hammer']","[301, 290]"
+sp500,ACGL,1d,"['hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[364, 327, 94, 4]"
+sp500,EW,1d,"['hammer', 'inverted_hammer', 'hammer', 'rebound', 'engulfing']","[707, 701, 679, 660, 174]"
+sp500,CINF,1d,,
+sp500,CPT,1d,,
+sp500,BKR,1d,,
+sp500,EBAY,1d,"['inverted_hammer', 'inverted_hammer', 'piercing_line']","[290, 189, 145]"
+sp500,CL,1d,,
+sp500,WAB,1d,"['hammer', 'engulfing']","[314, 60]"
+sp500,AME,1d,,
+sp500,EXPD,1d,,
+sp500,AVB,1d,,
+sp500,CAT,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[527, 458, 291]"
+sp500,HON,1d,,
+sp500,PSA,1d,,
+sp500,SNDK,1d,['hammer'],[286]
+sp500,SJM,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[192, 129, 53]"
+sp500,RTX,1d,['inverted_hammer'],[26]
+sp500,SNPS,1d,"['inverted_hammer', 'hammer', 'rebound', 'hammer', 'inverted_hammer']","[361, 292, 291, 134, 84]"
+sp500,ISRG,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[471, 314, 82, 56, 40]"
+sp500,ALLE,1d,['inverted_hammer'],[14]
+sp500,MAA,1d,,
+sp500,TER,1d,"['inverted_hammer', 'engulfing']","[651, 290]"
+sp500,HUM,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'inverted_hammer']","[263, 183, 179, 84, 77]"
+sp500,GIS,1d,,
+sp500,APO,1d,"['inverted_hammer', 'inverted_hammer']","[458, 312]"
+sp500,Q,1d,,
+sp500,TFC,1d,['inverted_hammer'],[57]
+sp500,PCG,1d,,
+sp500,UBER,1d,"['hammer', 'inverted_hammer', 'hammer', 'engulfing', 'hammer']","[528, 524, 459, 364, 112]"
+sp500,MMM,1d,,
+sp500,SMCI,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'piercing_line']","[530, 459, 389, 141, 50]"
+sp500,AJG,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[616, 369, 210]"
+sp500,ALB,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[458, 290, 283]"
+sp500,COR,1d,['engulfing'],[13]
+sp500,ETR,1d,,
+sp500,STLD,1d,,
+sp500,AON,1d,"['inverted_hammer', 'inverted_hammer']","[349, 57]"
+sp500,NDAQ,1d,['inverted_hammer'],[78]
+sp500,CTRA,1d,,
+sp500,MCD,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[402, 21, 16]"
+sp500,STE,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer']","[147, 77, 60, 58]"
+sp500,NEM,1d,['inverted_hammer'],[400]
+sp500,WST,1d,"['hammer', 'hammer']","[412, 132]"
+sp500,BDX,1d,['hammer'],[58]
+sp500,NKE,1d,"['inverted_hammer', 'inverted_hammer']","[301, 64]"
+sp500,FIX,1d,['hammer'],[291]
+sp500,HPQ,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[254, 94, 83]"
+sp500,CSX,1d,,
+sp500,CCI,1d,,
+sp500,PHM,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[481, 367, 362, 112, 60]"
+sp500,CAG,1d,,
+sp500,FANG,1d,,
+sp500,COP,1d,['hammer'],[32]
+sp500,SNA,1d,,
+sp500,LVS,1d,['inverted_hammer'],[290]
+sp500,CVNA,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[647, 361, 311, 291, 147]"
+sp500,FCX,1d,['hammer'],[52]
+sp500,BIIB,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'engulfing']","[464, 417, 395, 386, 288]"
+sp500,SWKS,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[769, 331, 87, 60]"
+sp500,MU,1d,"['inverted_hammer', 'hammer']","[927, 221]"
+sp500,EG,1d,,
+sp500,LII,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[291, 289, 56]"
+sp500,PNW,1d,,
+sp500,PEP,1d,"['inverted_hammer', 'inverted_hammer']","[3, 2]"
+sp500,EL,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[773, 699, 291, 60, 42]"
+sp500,AMCR,1d,,
+sp500,DECK,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[465, 314, 151, 64, 14]"
+sp500,VRTX,1d,"['hammer', 'hammer', 'piercing_line']","[538, 382, 204]"
+sp500,HUBB,1d,"['engulfing', 'inverted_hammer', 'hammer']","[290, 16, 15]"
+sp500,DPZ,1d,"['inverted_hammer', 'hammer']","[470, 51]"
+sp500,EIX,1d,,
+sp500,SBUX,1d,['inverted_hammer'],[290]
+sp500,SW,1d,['inverted_hammer'],[290]
+sp500,GE,1d,['inverted_hammer'],[930]
+sp500,EQR,1d,,
+sp500,OMC,1d,,
+sp500,CAH,1d,,
+sp500,ADP,1d,"['inverted_hammer', 'inverted_hammer', 'rebound']","[87, 78, 49]"
+sp500,JBHT,1d,,
+sp500,AMP,1d,,
+sp500,PKG,1d,['hammer'],[70]
+sp500,FRT,1d,,
+sp500,PGR,1d,['hammer'],[17]
+sp500,TSN,1d,,
+sp500,GM,1d,"['inverted_hammer', 'inverted_hammer']","[653, 334]"
+sp500,LW,1d,,
+sp500,D,1d,,
+sp500,HPE,1d,"['inverted_hammer', 'rebound']","[436, 291]"
+sp500,WAT,1d,"['inverted_hammer', 'piercing_line', 'engulfing', 'engulfing']","[489, 324, 77, 73]"
+sp500,CTSH,1d,"['inverted_hammer', 'inverted_hammer']","[290, 26]"
+sp500,APTV,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'rebound']","[393, 291, 208, 58, 10]"
+sp500,PAYC,1d,"['inverted_hammer', 'piercing_line', 'rebound', 'inverted_hammer']","[647, 82, 76, 70]"
+sp500,NXPI,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer, engulfing']","[604, 334, 61, 60]"
+sp500,BX,1d,['inverted_hammer'],[71]
+sp500,CDNS,1d,"['engulfing', 'hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[911, 895, 603, 523, 403]"
+sp500,TRGP,1d,['inverted_hammer'],[159]
+sp500,CRL,1d,"['inverted_hammer', 'hammer', 'piercing_line', 'piercing_line', 'hammer']","[344, 341, 324, 293, 82]"
+sp500,SYY,1d,,
+sp500,FIS,1d,['hammer'],[46]
+sp500,BMY,1d,,
+sp500,AOS,1d,"['inverted_hammer', 'inverted_hammer']","[410, 62]"
+sp500,ZBH,1d,['inverted_hammer'],[712]
+sp500,APA,1d,,
+sp500,NWSA,1d,,
+sp500,FE,1d,,
+sp500,SPGI,1d,,
+sp500,HAS,1d,"['inverted_hammer', 'hammer']","[651, 2]"
+sp500,COO,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'hammer']","[486, 484, 365, 60, 27]"
+sp500,DOW,1d,,
+sp500,GOOGL,1d,"['inverted_hammer', 'inverted_hammer', 'rebound', 'hammer']","[466, 292, 291, 78]"
+sp500,CTVA,1d,['inverted_hammer'],[654]
+sp500,MLM,1d,"['inverted_hammer', 'inverted_hammer']","[364, 11]"
+sp500,C,1d,['inverted_hammer'],[458]
+sp500,ZBRA,1d,"['hammer', 'engulfing', 'rebound', 'rebound', 'hammer']","[325, 324, 307, 292, 291]"
+sp500,AIG,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[349, 101, 52]"
+sp500,STZ,1d,"['inverted_hammer', 'inverted_hammer']","[334, 189]"
+sp500,EVRG,1d,,
+sp500,GDDY,1d,"['inverted_hammer', 'hammer', 'hammer', 'rebound', 'rebound']","[239, 222, 133, 74, 49]"
+sp500,PPL,1d,,
+sp500,CRH,1d,"['inverted_hammer', 'inverted_hammer']","[348, 239]"
+sp500,COF,1d,"['hammer', 'hammer', 'inverted_hammer']","[61, 60, 57]"
+sp500,UPS,1d,['hammer'],[61]
+sp500,CARR,1d,,
+sp500,TMUS,1d,['inverted_hammer'],[185]
+sp500,ESS,1d,,
+sp500,CI,1d,['inverted_hammer'],[364]
+sp500,WFC,1d,['hammer'],[60]
+sp500,NWS,1d,,
+sp500,DLR,1d,,
+sp500,MOH,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[755, 535, 434, 227, 213]"
+sp500,DOC,1d,['hammer'],[43]
+sp500,DASH,1d,"['inverted_hammer', 'engulfing', 'hammer']","[943, 937, 51]"
+sp500,WMT,1d,,
+sp500,TECH,1d,,
+sp500,VLTO,1d,"['inverted_hammer', 'hammer']","[47, 4]"
+sp500,CCL,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'rebound', 'engulfing']","[669, 458, 311, 291, 60]"
+sp500,DD,1d,,
+sp500,NSC,1d,['inverted_hammer'],[517]
+sp500,ZTS,1d,['engulfing'],[11]
+sp500,A,1d,"['hammer', 'piercing_line']","[79, 60]"
+sp500,MDT,1d,['inverted_hammer'],[74]
+sp500,MCK,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[433, 46, 41, 23, 17]"
+sp500,MGM,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'engulfing', 'hammer']","[683, 677, 361, 348, 208]"
+sp500,TJX,1d,,
+sp500,V,1d,['inverted_hammer'],[93]
+sp500,LOW,1d,"['inverted_hammer', 'hammer']","[134, 52]"
+sp500,DG,1d,"['inverted_hammer', 'inverted_hammer']","[690, 47]"
+sp500,LRCX,1d,['piercing_line'],[290]
+sp500,TT,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'engulfing']","[458, 337, 291, 121, 60]"
+sp500,WY,1d,['hammer'],[61]
+sp500,AVY,1d,['hammer'],[60]
+sp500,UHS,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer']","[365, 119, 62, 60]"
+sp500,L,1d,"['inverted_hammer', 'hammer']","[93, 90]"
+sp500,HOLX,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'hammer', 'inverted_hammer']","[324, 323, 322, 70, 44]"
+sp500,EXPE,1d,"['engulfing', 'inverted_hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[577, 458, 334, 72, 16]"
+sp500,IQV,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[599, 496, 495, 314, 295]"
+sp500,ICE,1d,"['inverted_hammer', 'hammer', 'inverted_hammer']","[147, 76, 4]"
+sp500,CHD,1d,,
+sp500,HBAN,1d,,
+sp500,REG,1d,,
+sp500,PANW,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'inverted_hammer']","[776, 351, 295, 133, 71]"
+sp500,WEC,1d,,
+sp500,MTB,1d,,
+sp500,ATO,1d,['inverted_hammer'],[2]
+sp500,ANET,1d,"['engulfing', 'inverted_hammer', 'rebound', 'engulfing', 'inverted_hammer']","[772, 320, 291, 290, 143]"
+sp500,CME,1d,['hammer'],[5]
+sp500,KEY,1d,['hammer'],[61]
+sp500,LIN,1d,['inverted_hammer'],[396]
+sp500,FISV,1d,"['engulfing', 'hammer', 'hammer', 'inverted_hammer']","[752, 310, 254, 142]"
+sp500,GPC,1d,['inverted_hammer'],[53]
+sp500,EFX,1d,"['inverted_hammer', 'inverted_hammer']","[532, 52]"
+sp500,PM,1d,,
+sp500,CMCSA,1d,['inverted_hammer'],[147]
+sp500,DXCM,1d,"['hammer', 'engulfing', 'hammer', 'inverted_hammer', 'inverted_hammer']","[238, 172, 168, 57, 33]"
+sp500,ERIE,1d,"['hammer', 'rebound', 'hammer']","[60, 58, 23]"
+sp500,RF,1d,['inverted_hammer'],[809]
+sp500,MTCH,1d,['inverted_hammer'],[290]
+sp500,WDC,1d,"['inverted_hammer', 'hammer', 'engulfing', 'hammer', 'hammer']","[866, 862, 806, 310, 295]"
+sp500,APP,1d,"['hammer', 'rebound', 'inverted_hammer', 'hammer']","[930, 875, 310, 81]"
+sp500,OXY,1d,"['inverted_hammer', 'hammer']","[290, 32]"
+sp500,JKHY,1d,"['inverted_hammer', 'inverted_hammer']","[892, 701]"
+sp500,MPC,1d,,
+sp500,HII,1d,['inverted_hammer'],[26]
+sp500,ULTA,1d,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[381, 380, 153, 49, 15]"
+sp500,BBY,1d,['inverted_hammer'],[65]
+sp500,NEE,1d,['hammer'],[3]
+sp500,SWK,1d,,
+sp500,LYB,1d,,
+sp500,XYZ,1d,"['hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[502, 464, 290, 136, 134]"
+sp500,CHRW,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[396, 336, 290]"
+sp500,MNST,1d,"['rebound', 'inverted_hammer', 'hammer', 'hammer', 'inverted_hammer']","[493, 363, 362, 60, 51]"
+sp500,ARES,1d,['inverted_hammer'],[458]
+sp500,PNR,1d,"['hammer', 'hammer', 'hammer']","[58, 23, 15]"
+sp500,BAX,1d,,
+sp500,UNP,1d,,
+sp500,MO,1d,,
+sp500,IR,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'piercing_line', 'engulfing']","[652, 395, 350, 348, 159]"
+sp500,PCAR,1d,['inverted_hammer'],[307]
+sp500,DDOG,1d,"['hammer', 'rebound', 'inverted_hammer', 'inverted_hammer', 'hammer']","[320, 310, 204, 103, 69]"
+sp500,WRB,1d,"['inverted_hammer', 'inverted_hammer']","[51, 3]"
+sp500,HST,1d,,
+sp500,TTWO,1d,"['hammer', 'piercing_line', 'hammer', 'hammer', 'engulfing']","[707, 704, 649, 563, 140]"
+sp500,FOXA,1d,['inverted_hammer'],[290]
+sp500,YUM,1d,,
+sp500,HAL,1d,,
+sp500,PSKY,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'hammer', 'hammer, engulfing']","[290, 145, 93, 86, 79]"
+sp500,HIG,1d,['inverted_hammer'],[57]
+sp500,VLO,1d,,
+sp500,MSFT,1d,['inverted_hammer'],[469]
+sp500,AMZN,1d,"['hammer', 'hammer', 'engulfing', 'hammer', 'engulfing']","[459, 319, 309, 133, 74]"
+sp500,CBOE,1d,,
+sp500,JPM,1d,['inverted_hammer'],[96]
+sp500,AXON,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'engulfing']","[319, 188, 137, 133, 36]"
+sp500,BALL,1d,['inverted_hammer'],[290]
+sp500,MRK,1d,['inverted_hammer'],[333]
+sp500,ROK,1d,"['inverted_hammer', 'inverted_hammer']","[712, 458]"
+sp500,DRI,1d,,
+sp500,PODD,1d,"['engulfing', 'hammer', 'hammer', 'hammer', 'hammer']","[663, 568, 169, 168, 5]"
+sp500,ABBV,1d,,
+sp500,WELL,1d,,
+sp500,F,1d,,
+sp500,EOG,1d,,
+sp500,AEE,1d,,
+sp500,JNJ,1d,['inverted_hammer'],[26]
+sp500,DGX,1d,,
+sp500,NVDA,1d,"['engulfing', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'piercing_line']","[930, 705, 437, 292, 290]"
+sp500,PPG,1d,,
+sp500,ADM,1d,,
+sp500,GS,1d,"['inverted_hammer', 'inverted_hammer']","[458, 290]"
+sp500,CEG,1d,"['hammer', 'hammer', 'piercing_line', 'hammer', 'hammer']","[470, 319, 290, 197, 10]"
+sp500,CHTR,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'rebound', 'inverted_hammer']","[362, 307, 208, 138, 93]"
+sp500,QCOM,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[93, 85, 53]"
+sp500,UDR,1d,,
+sp500,TXN,1d,['inverted_hammer'],[180]
+sp500,ORCL,1d,"['hammer', 'hammer', 'piercing_line', 'hammer']","[141, 139, 136, 86]"
+sp500,NCLH,1d,"['hammer', 'hammer, rebound', 'hammer', 'inverted_hammer', 'hammer']","[311, 291, 143, 142, 24]"
+sp500,VRSN,1d,,
+sp500,GD,1d,,
+sp500,COIN,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'hammer', 'hammer']","[699, 291, 134, 133, 84]"
+sp500,GEN,1d,['inverted_hammer'],[52]
+sp500,GILD,1d,['inverted_hammer'],[26]
+sp500,VZ,1d,,
+sp500,LNT,1d,,
+sp500,CRWD,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'hammer']","[851, 319, 313, 312, 131]"
+sp500,CNP,1w,,
+sp500,UAL,1w,"['hammer', 'inverted_hammer']","[140, 13]"
+sp500,NTAP,1w,"['piercing_line', 'hammer']","[61, 20]"
+sp500,PNC,1w,,
+sp500,DHI,1w,,
+sp500,ADSK,1w,"['hammer', 'hammer']","[110, 65]"
+sp500,ROL,1w,,
+sp500,BG,1w,,
+sp500,FTV,1w,,
+sp500,ECL,1w,,
+sp500,DAL,1w,['inverted_hammer'],[96]
+sp500,KR,1w,,
+sp500,HD,1w,,
+sp500,LULU,1w,"['engulfing', 'piercing_line']","[43, 3]"
+sp500,MA,1w,,
+sp500,HSY,1w,,
+sp500,GOOG,1w,['hammer'],[65]
+sp500,GRMN,1w,['hammer'],[29]
+sp500,ODFL,1w,['inverted_hammer'],[59]
+sp500,LH,1w,,
+sp500,CBRE,1w,,
+sp500,IVZ,1w,,
+sp500,IBKR,1w,,
+sp500,SOLV,1w,,
+sp500,FAST,1w,,
+sp500,INCY,1w,"['hammer', 'hammer']","[158, 111]"
+sp500,SO,1w,,
+sp500,TDY,1w,"['inverted_hammer', 'hammer']","[149, 29]"
+sp500,KO,1w,,
+sp500,AES,1w,,
+sp500,NRG,1w,,
+sp500,PFG,1w,,
+sp500,VST,1w,,
+sp500,ACN,1w,"['hammer', 'engulfing']","[15, 14]"
+sp500,STT,1w,,
+sp500,T,1w,,
+sp500,INTC,1w,['engulfing'],[93]
+sp500,EMR,1w,,
+sp500,APD,1w,,
+sp500,GEV,1w,,
+sp500,RMD,1w,,
+sp500,ARE,1w,,
+sp500,BXP,1w,,
+sp500,BK,1w,,
+sp500,ALL,1w,,
+sp500,CMG,1w,,
+sp500,ADI,1w,,
+sp500,SLB,1w,['hammer'],[58]
+sp500,IEX,1w,,
+sp500,DTE,1w,,
+sp500,GEHC,1w,,
+sp500,MKC,1w,,
+sp500,HLT,1w,,
+sp500,PTC,1w,,
+sp500,GPN,1w,,
+sp500,KMI,1w,,
+sp500,TPR,1w,,
+sp500,AMD,1w,,
+sp500,CTAS,1w,['inverted_hammer'],[5]
+sp500,CPAY,1w,,
+sp500,CPRT,1w,['inverted_hammer'],[27]
+sp500,MSI,1w,,
+sp500,TTD,1w,"['engulfing', 'hammer']","[37, 15]"
+sp500,RVTY,1w,,
+sp500,XEL,1w,,
+sp500,LUV,1w,,
+sp500,AMGN,1w,,
+sp500,IFF,1w,,
+sp500,HRL,1w,,
+sp500,POOL,1w,['hammer'],[29]
+sp500,PEG,1w,,
+sp500,FDS,1w,"['hammer', 'hammer', 'engulfing']","[31, 16, 15]"
+sp500,ED,1w,,
+sp500,BEN,1w,,
+sp500,ETN,1w,,
+sp500,HSIC,1w,,
+sp500,KHC,1w,,
+sp500,GLW,1w,,
+sp500,VTRS,1w,,
+sp500,BA,1w,"['hammer', 'piercing_line']","[140, 116]"
+sp500,TEL,1w,,
+sp500,CMI,1w,,
+sp500,AAPL,1w,,
+sp500,WM,1w,,
+sp500,XYL,1w,['inverted_hammer'],[13]
+sp500,JBL,1w,,
+sp500,WTW,1w,['hammer'],[4]
+sp500,ROST,1w,,
+sp500,NOW,1w,"['hammer', 'engulfing']","[65, 61]"
+sp500,NOC,1w,,
+sp500,USB,1w,,
+sp500,CPB,1w,,
+sp500,EQT,1w,,
+sp500,IP,1w,,
+sp500,WSM,1w,,
+sp500,META,1w,,
+sp500,MOS,1w,['inverted_hammer'],[4]
+sp500,BLDR,1w,"['hammer', 'hammer', 'hammer', 'inverted_hammer']","[66, 57, 29, 13]"
+sp500,PAYX,1w,,
+sp500,PSX,1w,,
+sp500,SYK,1w,,
+sp500,MAS,1w,,
+sp500,MCHP,1w,,
+sp500,SYF,1w,['inverted_hammer'],[13]
+sp500,DVN,1w,,
+sp500,HCA,1w,['inverted_hammer'],[2]
+sp500,NI,1w,,
+sp500,PLTR,1w,,
+sp500,HOOD,1w,,
+sp500,KKR,1w,,
+sp500,CNC,1w,['engulfing'],[43]
+sp500,PRU,1w,,
+sp500,LDOS,1w,,
+sp500,BRO,1w,"['hammer', 'inverted_hammer']","[31, 5]"
+sp500,WMB,1w,,
+sp500,DHR,1w,"['hammer', 'inverted_hammer']","[69, 6]"
+sp500,PG,1w,['hammer'],[26]
+sp500,KVUE,1w,,
+sp500,EPAM,1w,"['hammer', 'engulfing', 'hammer', 'hammer']","[157, 156, 106, 103]"
+sp500,MDLZ,1w,['hammer'],[29]
+sp500,LYV,1w,,
+sp500,KDP,1w,,
+sp500,DIS,1w,['inverted_hammer'],[96]
+sp500,VRSK,1w,['hammer'],[17]
+sp500,STX,1w,,
+sp500,BAC,1w,,
+sp500,CVS,1w,,
+sp500,WBD,1w,"['hammer', 'hammer', 'inverted_hammer']","[118, 110, 61]"
+sp500,CRM,1w,"['piercing_line', 'engulfing']","[61, 15]"
+sp500,OTIS,1w,['inverted_hammer'],[5]
+sp500,AWK,1w,,
+sp500,IT,1w,"['piercing_line', 'hammer', 'engulfing', 'hammer']","[61, 36, 15, 11]"
+sp500,KMB,1w,,
+sp500,PH,1w,,
+sp500,AMT,1w,,
+sp500,APH,1w,,
+sp500,AEP,1w,,
+sp500,CB,1w,['hammer'],[45]
+sp500,DLTR,1w,"['hammer', 'hammer']","[140, 84]"
+sp500,WDAY,1w,['engulfing'],[14]
+sp500,RCL,1w,,
+sp500,LHX,1w,,
+sp500,FFIV,1w,,
+sp500,CSCO,1w,,
+sp500,PFE,1w,,
+sp500,TRV,1w,,
+sp500,ORLY,1w,,
+sp500,TROW,1w,['inverted_hammer'],[13]
+sp500,CFG,1w,,
+sp500,TPL,1w,['hammer'],[46]
+sp500,EXC,1w,,
+sp500,NFLX,1w,['hammer'],[20]
+sp500,IRM,1w,,
+sp500,PYPL,1w,"['hammer', 'piercing_line']","[66, 61]"
+sp500,VTR,1w,,
+sp500,AKAM,1w,['hammer'],[106]
+sp500,LMT,1w,,
+sp500,DE,1w,,
+sp500,AVGO,1w,,
+sp500,GNRC,1w,,
+sp500,CF,1w,,
+sp500,TXT,1w,,
+sp500,AXP,1w,"['hammer', 'inverted_hammer']","[65, 13]"
+sp500,SRE,1w,,
+sp500,ALGN,1w,"['engulfing', 'hammer', 'engulfing']","[134, 65, 61]"
+sp500,TRMB,1w,"['engulfing', 'hammer', 'hammer']","[134, 20, 18]"
+sp500,CVX,1w,,
+sp500,OKE,1w,,
+sp500,ABNB,1w,,
+sp500,TGT,1w,,
+sp500,CLX,1w,,
+sp500,WYNN,1w,['inverted_hammer'],[96]
+sp500,CMS,1w,,
+sp500,DVA,1w,,
+sp500,J,1w,,
+sp500,MS,1w,['inverted_hammer'],[13]
+sp500,AMAT,1w,,
+sp500,MCO,1w,,
+sp500,DOV,1w,,
+sp500,RJF,1w,,
+sp500,ITW,1w,,
+sp500,VICI,1w,,
+sp500,O,1w,,
+sp500,HWM,1w,,
+sp500,XOM,1w,,
+sp500,BSX,1w,['engulfing'],[15]
+sp500,NTRS,1w,,
+sp500,EXR,1w,,
+sp500,CSGP,1w,"['inverted_hammer', 'hammer', 'engulfing', 'engulfing']","[104, 103, 30, 16]"
+sp500,FSLR,1w,"['inverted_hammer', 'hammer']","[139, 66]"
+sp500,SBAC,1w,,
+sp500,TAP,1w,,
+sp500,SCHW,1w,,
+sp500,INVH,1w,,
+sp500,ON,1w,"['engulfing', 'hammer']","[134, 69]"
+sp500,FTNT,1w,,
+sp500,RL,1w,,
+sp500,MET,1w,,
+sp500,PLD,1w,['hammer'],[61]
+sp500,GL,1w,,
+sp500,NUE,1w,['inverted_hammer'],[96]
+sp500,TSLA,1w,"['hammer', 'hammer', 'hammer', 'inverted_hammer']","[180, 179, 65, 62]"
+sp500,MAR,1w,,
+sp500,KEYS,1w,['hammer'],[163]
+sp500,ELV,1w,,
+sp500,TYL,1w,['hammer'],[4]
+sp500,VMC,1w,['hammer'],[13]
+sp500,ABT,1w,,
+sp500,KIM,1w,,
+sp500,EME,1w,,
+sp500,DUK,1w,,
+sp500,AIZ,1w,,
+sp500,EA,1w,,
+sp500,SHW,1w,,
+sp500,MRNA,1w,"['hammer', 'inverted_hammer', 'hammer', 'hammer']","[136, 90, 87, 69]"
+sp500,ES,1w,,
+sp500,SPG,1w,,
+sp500,DELL,1w,,
+sp500,FOX,1w,,
+sp500,LEN,1w,,
+sp500,FITB,1w,,
+sp500,RSG,1w,['engulfing'],[30]
+sp500,NDSN,1w,,
+sp500,JCI,1w,,
+sp500,EXE,1w,,
+sp500,AFL,1w,,
+sp500,TSCO,1w,,
+sp500,IBM,1w,,
+sp500,BR,1w,['inverted_hammer'],[12]
+sp500,CDW,1w,['hammer'],[4]
+sp500,PWR,1w,,
+sp500,TKO,1w,,
+sp500,FDX,1w,,
+sp500,ACGL,1w,,
+sp500,EW,1w,"['inverted_hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'engulfing']","[188, 146, 143, 141, 96]"
+sp500,CINF,1w,,
+sp500,CPT,1w,,
+sp500,BKR,1w,,
+sp500,EBAY,1w,,
+sp500,CL,1w,,
+sp500,WAB,1w,,
+sp500,AME,1w,,
+sp500,EXPD,1w,,
+sp500,AVB,1w,,
+sp500,CAT,1w,,
+sp500,HON,1w,,
+sp500,PSA,1w,,
+sp500,SNDK,1w,,
+sp500,SJM,1w,,
+sp500,RTX,1w,['inverted_hammer'],[6]
+sp500,SNPS,1w,"['hammer', 'hammer']","[66, 65]"
+sp500,ISRG,1w,['hammer'],[138]
+sp500,ALLE,1w,,
+sp500,MAA,1w,,
+sp500,TER,1w,['engulfing'],[59]
+sp500,HUM,1w,['hammer'],[17]
+sp500,GIS,1w,['hammer'],[8]
+sp500,APO,1w,,
+sp500,Q,1w,,
+sp500,TFC,1w,,
+sp500,PCG,1w,['inverted_hammer'],[70]
+sp500,UBER,1w,,
+sp500,MMM,1w,,
+sp500,SMCI,1w,,
+sp500,AJG,1w,,
+sp500,ALB,1w,"['inverted_hammer', 'hammer', 'hammer']","[96, 95, 66]"
+sp500,COR,1w,['engulfing'],[3]
+sp500,ETR,1w,,
+sp500,STLD,1w,,
+sp500,AON,1w,,
+sp500,NDAQ,1w,,
+sp500,CTRA,1w,,
+sp500,MCD,1w,,
+sp500,STE,1w,,
+sp500,NEM,1w,,
+sp500,WST,1w,"['engulfing', 'hammer']","[67, 61]"
+sp500,BDX,1w,,
+sp500,NKE,1w,['engulfing'],[8]
+sp500,FIX,1w,,
+sp500,HPQ,1w,,
+sp500,CSX,1w,,
+sp500,CCI,1w,,
+sp500,PHM,1w,,
+sp500,CAG,1w,,
+sp500,FANG,1w,,
+sp500,COP,1w,,
+sp500,SNA,1w,,
+sp500,LVS,1w,,
+sp500,CVNA,1w,,
+sp500,FCX,1w,,
+sp500,BIIB,1w,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'hammer']","[115, 112, 89, 77, 69]"
+sp500,SWKS,1w,,
+sp500,MU,1w,,
+sp500,EG,1w,,
+sp500,LII,1w,,
+sp500,PNW,1w,,
+sp500,PEP,1w,,
+sp500,EL,1w,,
+sp500,AMCR,1w,,
+sp500,DECK,1w,,
+sp500,VRTX,1w,,
+sp500,HUBB,1w,,
+sp500,DPZ,1w,,
+sp500,EIX,1w,,
+sp500,SBUX,1w,,
+sp500,SW,1w,,
+sp500,GE,1w,,
+sp500,EQR,1w,,
+sp500,OMC,1w,,
+sp500,CAH,1w,,
+sp500,ADP,1w,,
+sp500,JBHT,1w,,
+sp500,AMP,1w,['hammer'],[29]
+sp500,PKG,1w,,
+sp500,FRT,1w,,
+sp500,PGR,1w,,
+sp500,TSN,1w,,
+sp500,GM,1w,,
+sp500,LW,1w,,
+sp500,D,1w,,
+sp500,HPE,1w,['hammer'],[65]
+sp500,WAT,1w,,
+sp500,CTSH,1w,"['hammer', 'engulfing']","[15, 14]"
+sp500,APTV,1w,"['engulfing', 'hammer', 'hammer', 'hammer', 'engulfing']","[134, 81, 6, 5, 3]"
+sp500,PAYC,1w,"['hammer', 'hammer', 'engulfing']","[18, 17, 15]"
+sp500,NXPI,1w,['hammer'],[29]
+sp500,BX,1w,,
+sp500,CDNS,1w,['hammer'],[18]
+sp500,TRGP,1w,,
+sp500,CRL,1w,['inverted_hammer'],[70]
+sp500,SYY,1w,,
+sp500,FIS,1w,,
+sp500,BMY,1w,,
+sp500,AOS,1w,"['inverted_hammer', 'hammer']","[5, 3]"
+sp500,ZBH,1w,,
+sp500,APA,1w,,
+sp500,NWSA,1w,['hammer'],[29]
+sp500,FE,1w,,
+sp500,SPGI,1w,,
+sp500,HAS,1w,,
+sp500,COO,1w,['hammer'],[140]
+sp500,DOW,1w,,
+sp500,GOOGL,1w,"['hammer', 'hammer']","[65, 64]"
+sp500,CTVA,1w,['inverted_hammer'],[137]
+sp500,MLM,1w,['inverted_hammer'],[62]
+sp500,C,1w,,
+sp500,ZBRA,1w,"['hammer', 'inverted_hammer', 'engulfing', 'hammer']","[137, 68, 64, 29]"
+sp500,AIG,1w,,
+sp500,STZ,1w,['inverted_hammer'],[70]
+sp500,EVRG,1w,,
+sp500,GDDY,1w,"['hammer', 'engulfing']","[18, 14]"
+sp500,PPL,1w,,
+sp500,CRH,1w,,
+sp500,COF,1w,,
+sp500,UPS,1w,,
+sp500,CARR,1w,['inverted_hammer'],[70]
+sp500,TMUS,1w,,
+sp500,ESS,1w,,
+sp500,CI,1w,,
+sp500,WFC,1w,,
+sp500,NWS,1w,,
+sp500,DLR,1w,,
+sp500,MOH,1w,"['hammer', 'hammer']","[178, 40]"
+sp500,DOC,1w,,
+sp500,DASH,1w,,
+sp500,WMT,1w,,
+sp500,TECH,1w,"['hammer', 'piercing_line', 'inverted_hammer']","[136, 59, 13]"
+sp500,VLTO,1w,,
+sp500,CCL,1w,"['hammer', 'inverted_hammer']","[65, 13]"
+sp500,DD,1w,,
+sp500,NSC,1w,,
+sp500,ZTS,1w,,
+sp500,A,1w,"['hammer', 'inverted_hammer']","[66, 13]"
+sp500,MDT,1w,,
+sp500,MCK,1w,,
+sp500,MGM,1w,['hammer'],[140]
+sp500,TJX,1w,,
+sp500,V,1w,,
+sp500,LOW,1w,,
+sp500,DG,1w,,
+sp500,LRCX,1w,,
+sp500,TT,1w,,
+sp500,WY,1w,,
+sp500,AVY,1w,,
+sp500,UHS,1w,,
+sp500,L,1w,,
+sp500,HOLX,1w,"['hammer', 'hammer, engulfing']","[132, 58]"
+sp500,EXPE,1w,['hammer'],[16]
+sp500,IQV,1w,['engulfing'],[59]
+sp500,ICE,1w,,
+sp500,CHD,1w,,
+sp500,HBAN,1w,,
+sp500,REG,1w,,
+sp500,PANW,1w,,
+sp500,WEC,1w,,
+sp500,MTB,1w,,
+sp500,ATO,1w,,
+sp500,ANET,1w,"['hammer', 'piercing_line']","[65, 61]"
+sp500,CME,1w,,
+sp500,KEY,1w,,
+sp500,LIN,1w,,
+sp500,FISV,1w,['hammer'],[54]
+sp500,GPC,1w,,
+sp500,EFX,1w,"['hammer', 'hammer']","[31, 18]"
+sp500,PM,1w,,
+sp500,CMCSA,1w,,
+sp500,DXCM,1w,"['piercing_line', 'hammer']","[141, 102]"
+sp500,ERIE,1w,['hammer'],[15]
+sp500,RF,1w,['inverted_hammer'],[169]
+sp500,MTCH,1w,,
+sp500,WDC,1w,,
+sp500,APP,1w,['hammer'],[187]
+sp500,OXY,1w,,
+sp500,JKHY,1w,,
+sp500,MPC,1w,,
+sp500,HII,1w,,
+sp500,ULTA,1w,"['hammer', 'hammer', 'engulfing']","[158, 109, 106]"
+sp500,BBY,1w,,
+sp500,NEE,1w,,
+sp500,SWK,1w,,
+sp500,LYB,1w,,
+sp500,XYZ,1w,"['hammer', 'inverted_hammer', 'hammer', 'engulfing', 'engulfing']","[140, 139, 65, 64, 61]"
+sp500,CHRW,1w,,
+sp500,MNST,1w,['hammer'],[106]
+sp500,ARES,1w,['inverted_hammer'],[14]
+sp500,PNR,1w,['inverted_hammer'],[5]
+sp500,BAX,1w,['hammer'],[31]
+sp500,UNP,1w,,
+sp500,MO,1w,,
+sp500,IR,1w,['hammer'],[3]
+sp500,PCAR,1w,,
+sp500,DDOG,1w,['hammer'],[67]
+sp500,WRB,1w,,
+sp500,HST,1w,,
+sp500,TTWO,1w,,
+sp500,FOXA,1w,['hammer'],[15]
+sp500,YUM,1w,,
+sp500,HAL,1w,,
+sp500,PSKY,1w,"['inverted_hammer', 'hammer']","[17, 12]"
+sp500,HIG,1w,,
+sp500,VLO,1w,,
+sp500,MSFT,1w,,
+sp500,AMZN,1w,['hammer'],[181]
+sp500,CBOE,1w,,
+sp500,JPM,1w,,
+sp500,AXON,1w,,
+sp500,BALL,1w,,
+sp500,MRK,1w,,
+sp500,ROK,1w,['inverted_hammer'],[13]
+sp500,DRI,1w,['hammer'],[29]
+sp500,PODD,1w,"['inverted_hammer', 'engulfing']","[4, 3]"
+sp500,ABBV,1w,,
+sp500,WELL,1w,,
+sp500,F,1w,,
+sp500,EOG,1w,,
+sp500,AEE,1w,,
+sp500,JNJ,1w,,
+sp500,DGX,1w,,
+sp500,NVDA,1w,,
+sp500,PPG,1w,,
+sp500,ADM,1w,,
+sp500,GS,1w,,
+sp500,CEG,1w,,
+sp500,CHTR,1w,"['hammer', 'engulfing', 'hammer', 'hammer']","[118, 39, 32, 6]"
+sp500,QCOM,1w,,
+sp500,UDR,1w,,
+sp500,TXN,1w,,
+sp500,ORCL,1w,,
+sp500,NCLH,1w,"['hammer', 'engulfing']","[65, 59]"
+sp500,VRSN,1w,,
+sp500,GD,1w,,
+sp500,COIN,1w,"['inverted_hammer', 'engulfing']","[182, 61]"
+sp500,GEN,1w,,
+sp500,GILD,1w,,
+sp500,VZ,1w,,
+sp500,LNT,1w,,
+sp500,CRWD,1w,"['piercing_line', 'hammer']","[96, 15]"
+crypto,MKR-USD,1d,"['inverted_hammer', 'hammer', 'hammer']","[666, 507, 485]"
+crypto,XRP,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer']","[84, 83, 82, 2]"
+crypto,ALGO-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer']","[958, 709, 698, 671]"
+crypto,USDC-USD,1d,,
+crypto,DOT-USD,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'hammer']","[722, 671, 492, 450, 422]"
+crypto,AAVE-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer']","[698, 463, 346, 194]"
+crypto,AXS,1d,['inverted_hammer'],[148]
+crypto,USDC,1d,,
+crypto,LTC-USD,1d,"['hammer', 'hammer', 'hammer']","[229, 135, 6]"
+crypto,UNI-USD,1d,"['hammer', 'engulfing', 'hammer', 'hammer', 'hammer']","[936, 602, 599, 592, 591]"
+crypto,LINK-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[463, 460, 346, 229, 211]"
+crypto,BTC-USD,1d,"['inverted_hammer', 'hammer', 'hammer', 'engulfing', 'hammer']","[450, 229, 194, 121, 6]"
+crypto,TRX,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[898, 878, 871, 759, 707]"
+crypto,VET,1d,"['inverted_hammer', 'inverted_hammer']","[458, 290]"
+crypto,LTC,1d,,
+crypto,BTC,1d,"['hammer', 'inverted_hammer', 'hammer']","[319, 136, 2]"
+crypto,ATOM-USD,1d,"['hammer', 'engulfing', 'rebound', 'hammer', 'inverted_hammer']","[637, 633, 212, 173, 168]"
+crypto,DOGE-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'engulfing']","[698, 463, 460, 211, 210]"
+crypto,EOS-USD,1d,"['hammer', 'hammer', 'hammer', 'engulfing', 'hammer']","[463, 246, 194, 131, 6]"
+crypto,ATOM,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[459, 239, 224, 198, 148]"
+crypto,APE-USD,1d,"['hammer, engulfing', 'engulfing', 'engulfing', 'hammer']","[877, 712, 252, 113]"
+crypto,ETH-USD,1d,"['hammer', 'hammer']","[460, 6]"
+crypto,SHIB-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[196, 123, 121, 117, 95]"
+crypto,MANA,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'inverted_hammer']","[292, 238, 147, 83, 81]"
+crypto,FIL-USD,1d,"['hammer', 'hammer', 'engulfing']","[577, 124, 121]"
+crypto,ENJ,1d,,
+crypto,MKR,1d,"['hammer', 'hammer', 'inverted_hammer', 'rebound']","[190, 185, 184, 80]"
+crypto,MANA-USD,1d,"['hammer', 'engulfing']","[698, 166]"
+crypto,NEAR,1d,,
+crypto,XLM-USD,1d,"['hammer', 'hammer', 'engulfing', 'hammer', 'hammer']","[608, 463, 460, 229, 194]"
+crypto,BNB-USD,1d,['hammer'],[201]
+crypto,ETH,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[136, 84, 83, 77, 11]"
+crypto,CHZ-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer']","[698, 492, 346, 306]"
+crypto,ADA-USD,1d,"['hammer', 'hammer', 'hammer', 'engulfing', 'hammer']","[346, 229, 196, 121, 6]"
+crypto,CAKE-USD,1d,"['hammer', 'hammer', 'hammer', 'engulfing', 'hammer']","[671, 530, 492, 121, 16]"
+crypto,XTZ-USD,1d,"['hammer', 'engulfing', 'hammer']","[463, 412, 346]"
+crypto,FTM-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[511, 453, 357, 193, 166]"
+crypto,WBTC-USD,1d,"['hammer', 'hammer', 'hammer', 'engulfing', 'hammer']","[229, 197, 194, 121, 6]"
+crypto,KLAY-USD,1d,"['hammer', 'hammer', 'engulfing', 'engulfing', 'hammer']","[678, 671, 478, 476, 238]"
+crypto,SOL-USD,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[714, 712, 463, 194, 2]"
+crypto,BTM,1d,"['hammer', 'hammer', 'inverted_hammer', 'engulfing']","[135, 129, 9, 8]"
+crypto,ENJ-USD,1d,"['hammer', 'hammer', 'hammer', 'engulfing']","[698, 492, 346, 16]"
+crypto,NEO,1d,"['inverted_hammer', 'piercing_line', 'hammer', 'hammer', 'engulfing']","[498, 419, 414, 274, 210]"
+crypto,KSM-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[709, 698, 492, 124, 6]"
+crypto,USDT-USD,1d,['inverted_hammer'],[735]
+crypto,EOS,1d,['inverted_hammer'],[49]
+crypto,XEM-USD,1d,"['engulfing', 'hammer', 'hammer']","[709, 422, 246]"
+crypto,NEAR-USD,1d,"['hammer', 'hammer', 'hammer']","[698, 577, 346]"
+crypto,LINK,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing']","[857, 523, 312]"
+crypto,DASH,1d,"['inverted_hammer', 'engulfing', 'hammer']","[943, 937, 51]"
+crypto,NEO-USD,1d,"['hammer', 'inverted_hammer', 'engulfing', 'hammer', 'hammer']","[456, 423, 422, 346, 2]"
+crypto,THETA-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[460, 456, 449, 346, 211]"
+crypto,BTG-USD,1d,"['hammer', 'hammer']","[763, 430]"
+crypto,MATIC-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[274, 71, 28, 25, 21]"
+crypto,XRP-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[463, 460, 429, 346, 194]"
+crypto,EGLD-USD,1d,"['hammer', 'hammer', 'rebound', 'rebound', 'hammer']","[492, 355, 196, 167, 6]"
+crypto,SAND-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'rebound']","[698, 463, 346, 229, 125]"
+crypto,BTG,1d,"['inverted_hammer', 'hammer']","[458, 52]"
+crypto,VET-USD,1d,"['hammer', 'hammer', 'engulfing', 'hammer']","[463, 124, 121, 5]"
+crypto,ZIL-USD,1d,"['hammer', 'hammer']","[698, 346]"
+crypto,QNT-USD,1d,"['engulfing', 'hammer']","[666, 429]"
+crypto,AVAX-USD,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'engulfing']","[463, 211, 194, 124, 121]"
+crypto,AXS-USD,1d,"['hammer', 'engulfing', 'hammer', 'hammer', 'rebound']","[456, 420, 346, 306, 194]"
+crypto,TRX-USD,1d,"['hammer', 'hammer', 'engulfing', 'hammer']","[814, 776, 775, 737]"
+crypto,DASH-USD,1d,"['hammer', 'hammer', 'hammer']","[709, 506, 422]"
+crypto,CAKE,1d,['inverted_hammer'],[290]
+crypto,MKR-USD,1w,,
+crypto,XRP,1w,,
+crypto,ALGO-USD,1w,,
+crypto,USDC-USD,1w,,
+crypto,DOT-USD,1w,,
+crypto,AAVE-USD,1w,"['hammer', 'engulfing']","[18, 17]"
+crypto,AXS,1w,,
+crypto,USDC,1w,,
+crypto,LTC-USD,1w,,
+crypto,UNI-USD,1w,,
+crypto,LINK-USD,1w,['hammer'],[96]
+crypto,BTC-USD,1w,,
+crypto,TRX,1w,,
+crypto,VET,1w,,
+crypto,LTC,1w,,
+crypto,BTC,1w,['engulfing'],[14]
+crypto,ATOM-USD,1w,"['hammer', 'hammer']","[32, 31]"
+crypto,DOGE-USD,1w,,
+crypto,EOS-USD,1w,,
+crypto,ATOM,1w,,
+crypto,APE-USD,1w,"['hammer', 'hammer']","[96, 18]"
+crypto,ETH-USD,1w,['hammer'],[18]
+crypto,SHIB-USD,1w,,
+crypto,MANA,1w,"['hammer', 'hammer']","[32, 8]"
+crypto,FIL-USD,1w,,
+crypto,ENJ,1w,,
+crypto,MKR,1w,"['engulfing', 'inverted_hammer', 'engulfing']","[20, 15, 9]"
+crypto,MANA-USD,1w,,
+crypto,NEAR,1w,,
+crypto,XLM-USD,1w,['hammer'],[18]
+crypto,BNB-USD,1w,,
+crypto,ETH,1w,,
+crypto,CHZ-USD,1w,,
+crypto,ADA-USD,1w,['hammer'],[96]
+crypto,CAKE-USD,1w,['hammer'],[96]
+crypto,XTZ-USD,1w,,
+crypto,FTM-USD,1w,,
+crypto,WBTC-USD,1w,,
+crypto,KLAY-USD,1w,,
+crypto,SOL-USD,1w,['engulfing'],[8]
+crypto,BTM,1w,['inverted_hammer'],[3]
+crypto,ENJ-USD,1w,['hammer'],[96]
+crypto,NEO,1w,"['hammer', 'hammer', 'engulfing']","[140, 87, 50]"
+crypto,KSM-USD,1w,"['hammer', 'engulfing']","[96, 32]"
+crypto,USDT-USD,1w,,
+crypto,EOS,1w,,
+crypto,XEM-USD,1w,"['inverted_hammer', 'inverted_hammer']","[50, 18]"
+crypto,NEAR-USD,1w,,
+crypto,LINK,1w,['inverted_hammer'],[102]
+crypto,DASH,1w,,
+crypto,NEO-USD,1w,,
+crypto,THETA-USD,1w,"['engulfing', 'engulfing']","[59, 21]"
+crypto,BTG-USD,1w,,
+crypto,MATIC-USD,1w,['hammer'],[34]
+crypto,XRP-USD,1w,,
+crypto,EGLD-USD,1w,"['engulfing', 'engulfing']","[31, 27]"
+crypto,SAND-USD,1w,,
+crypto,BTG,1w,,
+crypto,VET-USD,1w,,
+crypto,ZIL-USD,1w,,
+crypto,QNT-USD,1w,,
+crypto,AVAX-USD,1w,,
+crypto,AXS-USD,1w,['hammer'],[31]
+crypto,TRX-USD,1w,['hammer'],[31]
+crypto,DASH-USD,1w,,
+crypto,CAKE,1w,,
+europe,REL.L,1d,['inverted_hammer'],[78]
+europe,STLAM.MI,1d,['inverted_hammer'],[183]
+europe,BLND.L,1d,"['hammer', 'engulfing', 'inverted_hammer', 'inverted_hammer', 'hammer']","[804, 741, 705, 400, 352]"
+europe,ADM.L,1d,"['engulfing', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[976, 819, 817, 405, 122]"
+europe,ADEN.SW,1d,['engulfing'],[11]
+europe,SAND.ST,1d,"['inverted_hammer', 'inverted_hammer']","[286, 58]"
+europe,ABN.AS,1d,,
+europe,WEIR.L,1d,"['hammer, engulfing', 'inverted_hammer', 'inverted_hammer', 'hammer']","[951, 948, 671, 16]"
+europe,LR.PA,1d,['inverted_hammer'],[293]
+europe,TEN.MI,1d,,
+europe,GLEN.L,1d,"['inverted_hammer', 'hammer', 'hammer', 'inverted_hammer', 'hammer']","[758, 577, 570, 469, 458]"
+europe,ATO.PA,1d,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[444, 443, 234, 72, 70]"
+europe,NETC.CO,1d,"['inverted_hammer', 'engulfing', 'inverted_hammer', 'hammer', 'hammer']","[640, 639, 529, 528, 208]"
+europe,SASA.IS,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[677, 617, 597, 433, 342]"
+europe,HEN3.DE,1d,,
+europe,ALK-B.CO,1d,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[920, 917, 891, 539, 359]"
+europe,SHEL.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'hammer']","[599, 461, 364, 17]"
+europe,NTGY.MC,1d,,
+europe,IMI.L,1d,['hammer'],[286]
+europe,GET.PA,1d,,
+europe,KER.PA,1d,,
+europe,ML.PA,1d,,
+europe,INGA.AS,1d,,
+europe,SMT.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'hammer', 'hammer']","[600, 468, 465, 461, 58]"
+europe,CARL-B.CO,1d,"['inverted_hammer', 'inverted_hammer']","[283, 45]"
+europe,MT.AS,1d,"['inverted_hammer', 'inverted_hammer']","[465, 291]"
+europe,VOLV-B.ST,1d,['inverted_hammer'],[286]
+europe,WKL.AS,1d,,
+europe,ACS.MC,1d,,
+europe,LAND.L,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[744, 693, 571, 316, 314]"
+europe,HOLN.SW,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[454, 285, 240]"
+europe,ALV.DE,1d,['inverted_hammer'],[291]
+europe,HO.PA,1d,,
+europe,BESI.AS,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[343, 319, 293, 137]"
+europe,PSM.DE,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[785, 784, 291, 177, 137]"
+europe,TEMN.SW,1d,['inverted_hammer'],[285]
+europe,BAYN.DE,1d,"['engulfing', 'inverted_hammer', 'hammer']","[587, 293, 62]"
+europe,DBK.DE,1d,['inverted_hammer'],[291]
+europe,BMW.DE,1d,,
+europe,DIA.MI,1d,,
+europe,PUM.DE,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[291, 289, 213, 211, 210]"
+europe,GRF.MC,1d,"['hammer', 'inverted_hammer', 'hammer']","[154, 145, 144]"
+europe,ELISA.HE,1d,['inverted_hammer'],[149]
+europe,SCMN.SW,1d,,
+europe,LDO.MI,1d,"['inverted_hammer', 'hammer']","[129, 16]"
+europe,IMB.L,1d,"['hammer', 'inverted_hammer', 'hammer', 'inverted_hammer', 'hammer']","[769, 760, 97, 32, 1]"
+europe,RR.L,1d,"['hammer', 'engulfing']","[158, 129]"
+europe,LATO-B.ST,1d,"['inverted_hammer', 'inverted_hammer']","[286, 58]"
+europe,LIN.DE,1d,['inverted_hammer'],[128]
+europe,TATE.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[352, 314, 243, 171, 166]"
+europe,VIV.PA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[375, 293, 291, 49]"
+europe,III.L,1d,"['inverted_hammer', 'hammer']","[930, 129]"
+europe,AF.PA,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[465, 389, 178, 170, 61]"
+europe,MAERSK-B.CO,1d,,
+europe,PRU.L,1d,"['engulfing', 'engulfing', 'hammer', 'hammer', 'hammer']","[599, 544, 390, 156, 43]"
+europe,HEI.DE,1d,['inverted_hammer'],[291]
+europe,REC.MI,1d,,
+europe,JEN.DE,1d,['hammer'],[51]
+europe,CABK.MC,1d,['inverted_hammer'],[293]
+europe,NESN.SW,1d,,
+europe,TW.L,1d,"['hammer', 'inverted_hammer', 'rebound', 'inverted_hammer', 'hammer']","[734, 570, 290, 222, 11]"
+europe,STMPA.PA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[465, 443, 338, 300, 291]"
+europe,PKN.WA,1d,,
+europe,ANTO.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[597, 440, 131, 50]"
+europe,BA.L,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[765, 468, 355, 151, 47]"
+europe,SW.PA,1d,,
+europe,JMAT.L,1d,"['hammer', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[761, 760, 503, 368]"
+europe,THYAO.IS,1d,"['inverted_hammer', 'hammer']","[460, 157]"
+europe,IAG.L,1d,"['inverted_hammer', 'hammer', 'hammer', 'inverted_hammer', 'inverted_hammer']","[947, 923, 859, 414, 305]"
+europe,ABBN.SW,1d,"['inverted_hammer', 'inverted_hammer']","[454, 283]"
+europe,RNO.PA,1d,,
+europe,PHIA.AS,1d,['inverted_hammer'],[293]
+europe,SSAB-A.ST,1d,['inverted_hammer'],[286]
+europe,SU.PA,1d,"['inverted_hammer', 'inverted_hammer']","[293, 291]"
+europe,SINCH.ST,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[410, 382, 289, 79, 68]"
+europe,BT-A.L,1d,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[928, 926, 875, 600, 141]"
+europe,AENA.MC,1d,,
+europe,MONC.MI,1d,,
+europe,LEG.DE,1d,,
+europe,GSK.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'hammer', 'hammer']","[815, 732, 427, 391, 92]"
+europe,DHER.DE,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[76, 64, 56, 53, 50]"
+europe,ASML.AS,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[532, 443, 291]"
+europe,ISS.CO,1d,['inverted_hammer'],[345]
+europe,KINV-B.ST,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer', 'rebound']","[286, 184, 92, 72, 58]"
+europe,AMS.MC,1d,"['inverted_hammer', 'inverted_hammer']","[293, 173]"
+europe,TRV.DE,1d,"['hammer', 'inverted_hammer', 'engulfing', 'hammer']","[211, 187, 183, 46]"
+europe,ACA.PA,1d,,
+europe,ILU.F,1d,"['rebound', 'engulfing', 'rebound', 'inverted_hammer', 'inverted_hammer']","[690, 304, 297, 295, 80]"
+europe,HLMA.L,1d,"['hammer', 'piercing_line', 'hammer', 'hammer', 'piercing_line']","[935, 745, 704, 676, 672]"
+europe,RS1.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[364, 335, 315, 52, 40]"
+europe,TSCO.L,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[948, 935, 761]"
+europe,COLO-B.CO,1d,"['inverted_hammer', 'inverted_hammer']","[83, 21]"
+europe,CAP.PA,1d,['inverted_hammer'],[293]
+europe,FER.MC,1d,['inverted_hammer'],[293]
+europe,SCA-B.ST,1d,"['inverted_hammer', 'inverted_hammer']","[286, 15]"
+europe,COFA.PA,1d,,
+europe,ABF.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[601, 563, 364, 96, 93]"
+europe,KESKOA.HE,1d,,
+europe,ROCK-B.CO,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[285, 281, 55]"
+europe,UPM.HE,1d,['inverted_hammer'],[287]
+europe,LGEN.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'inverted_hammer', 'hammer']","[745, 703, 461, 399, 58]"
+europe,BAER.SW,1d,"['inverted_hammer', 'inverted_hammer']","[285, 57]"
+europe,COLR.BR,1d,['inverted_hammer'],[49]
+europe,GEBN.SW,1d,['inverted_hammer'],[285]
+europe,BNP.PA,1d,,
+europe,CA.PA,1d,,
+europe,EVD.DE,1d,['inverted_hammer'],[291]
+europe,MGNS.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[952, 871, 319, 309, 137]"
+europe,STERV.HE,1d,"['inverted_hammer', 'hammer', 'engulfing']","[289, 25, 22]"
+europe,SIKA.SW,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[454, 285, 283]"
+europe,AZA.ST,1d,,
+europe,TREL-B.ST,1d,['inverted_hammer'],[286]
+europe,UNI.MI,1d,['inverted_hammer'],[290]
+europe,ZAL.DE,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'engulfing']","[142, 139, 21, 18, 17]"
+europe,TELIA.ST,1d,,
+europe,MB.MI,1d,['inverted_hammer'],[290]
+europe,ZURN.SW,1d,,
+europe,ABI.BR,1d,"['inverted_hammer', 'inverted_hammer']","[293, 49]"
+europe,NIBE-B.ST,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[288, 286, 284, 5, 3]"
+europe,RIO.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[503, 452, 363, 254, 252]"
+europe,VNA.DE,1d,,
+europe,EDEN.PA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[293, 185, 177]"
+europe,TPK.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer', 'hammer']","[558, 319, 306, 24, 14]"
+europe,SGO.PA,1d,"['inverted_hammer', 'inverted_hammer']","[192, 62]"
+europe,VOD.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'inverted_hammer', 'hammer']","[770, 761, 633, 498, 288]"
+europe,FRE.DE,1d,"['inverted_hammer', 'hammer']","[668, 4]"
+europe,DTE.DE,1d,,
+europe,MRK.DE,1d,"['inverted_hammer', 'inverted_hammer']","[490, 291]"
+europe,ITX.MC,1d,"['inverted_hammer', 'inverted_hammer']","[64, 59]"
+europe,BHP.L,1d,"['hammer', 'hammer', 'hammer', 'inverted_hammer', 'hammer']","[597, 461, 454, 177, 50]"
+europe,LLOY.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[743, 462, 399, 62]"
+europe,IMCD.AS,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[720, 535, 293]"
+europe,IHG.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer, engulfing', 'inverted_hammer']","[290, 288, 62, 60]"
+europe,CPG.L,1d,['hammer'],[86]
+europe,AIXA.DE,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'piercing_line']","[657, 570, 543, 291]"
+europe,LHA.DE,1d,['inverted_hammer'],[167]
+europe,ASM.AS,1d,"['inverted_hammer', 'rebound', 'hammer']","[683, 294, 132]"
+europe,ATCO-A.ST,1d,"['inverted_hammer', 'inverted_hammer', 'piercing_line']","[286, 284, 48]"
+europe,BOSS.DE,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[565, 475, 469, 307, 170]"
+europe,METSO.HE,1d,['inverted_hammer'],[287]
+europe,WTB.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[145, 135, 125, 123, 64]"
+europe,FRES.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'hammer', 'engulfing']","[834, 782, 715, 500, 48]"
+europe,ISP.MI,1d,,
+europe,NOVO-B.CO,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[275, 206, 138, 78]"
+europe,PRX.AS,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer', 'rebound']","[356, 132, 126, 64, 52]"
+europe,ASSA-B.ST,1d,"['inverted_hammer', 'inverted_hammer', 'piercing_line', 'engulfing']","[286, 284, 48, 10]"
+europe,PST.MI,1d,,
+europe,COL.MC,1d,"['inverted_hammer', 'inverted_hammer']","[165, 132]"
+europe,SPX.L,1d,"['engulfing', 'inverted_hammer', 'engulfing', 'hammer', 'hammer']","[733, 699, 661, 547, 543]"
+europe,CRDA.L,1d,"['inverted_hammer', 'hammer', 'hammer', 'inverted_hammer', 'piercing_line']","[760, 675, 607, 291, 211]"
+europe,NDA-FI.HE,1d,['inverted_hammer'],[287]
+europe,VWS.CO,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[831, 661, 476, 386]"
+europe,SDR.L,1d,"['inverted_hammer', 'inverted_hammer', 'rebound', 'inverted_hammer', 'inverted_hammer']","[691, 669, 659, 394, 390]"
+europe,IPN.PA,1d,['inverted_hammer'],[2]
+europe,TRYG.CO,1d,['inverted_hammer'],[22]
+europe,MTX.DE,1d,"['inverted_hammer', 'inverted_hammer']","[133, 130]"
+europe,FBK.MI,1d,,
+europe,TKA.DE,1d,['hammer'],[59]
+europe,DGE.L,1d,"['inverted_hammer', 'hammer', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[241, 173, 170, 65, 51]"
+europe,STAN.L,1d,"['hammer', 'engulfing', 'hammer', 'inverted_hammer', 'hammer']","[808, 597, 291, 288, 58]"
+europe,WLN.PA,1d,"['hammer', 'hammer', 'engulfing', 'engulfing', 'inverted_hammer']","[86, 59, 56, 41, 35]"
+europe,PSN.L,1d,"['hammer', 'rebound', 'hammer', 'hammer', 'piercing_line']","[394, 361, 212, 202, 48]"
+europe,BATS.L,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[408, 363, 235, 167, 166]"
+europe,RAA.DE,1d,['inverted_hammer'],[291]
+europe,G.MI,1d,,
+europe,OR.PA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[413, 293, 75]"
+europe,AC.PA,1d,['inverted_hammer'],[293]
+europe,UTG.L,1d,"['inverted_hammer', 'inverted_hammer', 'rebound', 'hammer', 'rebound']","[213, 193, 163, 157, 136]"
+europe,NDA-SE.ST,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[545, 455, 46]"
+europe,VOW3.DE,1d,"['inverted_hammer', 'inverted_hammer']","[175, 61]"
+europe,BAMI.MI,1d,,
+europe,SAGA-B.ST,1d,"['inverted_hammer', 'inverted_hammer']","[75, 48]"
+europe,RHM.DE,1d,"['inverted_hammer', 'hammer']","[129, 16]"
+europe,BP.L,1d,"['inverted_hammer', 'rebound', 'engulfing', 'hammer', 'hammer']","[438, 423, 398, 389, 101]"
+europe,CNA.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[647, 462, 396, 288]"
+europe,EL.PA,1d,['inverted_hammer'],[293]
+europe,DSV.CO,1d,"['inverted_hammer', 'engulfing', 'inverted_hammer']","[934, 917, 281]"
+europe,ALO.PA,1d,"['hammer', 'rebound', 'hammer', 'hammer']","[636, 615, 443, 262]"
+europe,ULVR.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[363, 48, 45, 44, 41]"
+europe,ORSTED.CO,1d,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'inverted_hammer']","[797, 390, 335, 258, 180]"
+europe,IBE.MC,1d,,
+europe,BPE.MI,1d,,
+europe,EXPN.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[364, 290, 257, 167, 92]"
+europe,AIR.PA,1d,,
+europe,BAVA.CO,1d,"['piercing_line', 'hammer', 'hammer', 'piercing_line', 'hammer']","[649, 581, 405, 385, 108]"
+europe,HSBA.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer']","[927, 601, 53]"
+europe,ALFA.ST,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[455, 286, 58]"
+europe,KCR.HE,1d,,
+europe,RWE.DE,1d,['inverted_hammer'],[13]
+europe,SAN.PA,1d,['inverted_hammer'],[116]
+europe,ENGI.PA,1d,['inverted_hammer'],[212]
+europe,WCH.DE,1d,"['inverted_hammer', 'inverted_hammer']","[291, 289]"
+europe,VIE.PA,1d,['inverted_hammer'],[293]
+europe,AALB.AS,1d,['inverted_hammer'],[59]
+europe,NXT.L,1d,"['piercing_line', 'inverted_hammer', 'inverted_hammer']","[948, 761, 388]"
+europe,KEMIRA.HE,1d,['inverted_hammer'],[287]
+europe,TEF.MC,1d,,
+europe,P911.DE,1d,"['inverted_hammer', 'hammer']","[186, 94]"
+europe,EOAN.DE,1d,,
+europe,AUTO.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'rebound', 'rebound']","[537, 363, 173, 102, 92]"
+europe,SRG.MI,1d,,
+europe,ERIC-B.ST,1d,['inverted_hammer'],[286]
+europe,SEB-A.ST,1d,['inverted_hammer'],[286]
+europe,G1A.DE,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[291, 118, 9]"
+europe,AD.AS,1d,"['hammer', 'hammer', 'engulfing']","[20, 16, 13]"
+europe,BN.PA,1d,['inverted_hammer'],[92]
+europe,SKF-B.ST,1d,"['inverted_hammer', 'inverted_hammer']","[286, 284]"
+europe,KGH.L,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[926, 836, 754, 126, 122]"
+europe,BAB.L,1d,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'engulfing']","[156, 48, 24, 16, 11]"
+europe,ORA.PA,1d,,
+europe,HIK.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer', 'engulfing']","[396, 309, 230, 228, 204]"
+europe,NEXI.MI,1d,,
+europe,MKS.L,1d,"['inverted_hammer', 'inverted_hammer']","[601, 352]"
+europe,MAP.MC,1d,['inverted_hammer'],[293]
+europe,HEXA-B.ST,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[398, 286, 284, 122, 85]"
+europe,SPM.MI,1d,,
+europe,SGRO.L,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'engulfing']","[405, 398, 391, 365, 363]"
+europe,FORTUM.HE,1d,['inverted_hammer'],[198]
+europe,AZM.MI,1d,,
+europe,TEP.PA,1d,,
+europe,AV.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[745, 290, 188, 156]"
+europe,CRH.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'hammer']","[661, 479, 209, 32, 28]"
+europe,WHR.L,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[544, 543, 542, 409, 406]"
+europe,MBG.DE,1d,,
+europe,DCC.L,1d,"['inverted_hammer', 'hammer', 'hammer, engulfing', 'hammer']","[948, 734, 543, 468]"
+europe,JD.L,1d,"['inverted_hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[345, 342, 316, 240, 143]"
+europe,TRN.MI,1d,,
+europe,SAP.DE,1d,"['inverted_hammer', 'inverted_hammer', 'rebound']","[289, 133, 86]"
+europe,ABBV.SW,1d,,
+europe,SGSN.SW,1d,['inverted_hammer'],[285]
+europe,ADS.DE,1d,"['inverted_hammer', 'inverted_hammer']","[289, 210]"
+europe,HMSO.L,1d,"['piercing_line', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[926, 809, 309, 191, 43]"
+europe,UCG.MI,1d,['inverted_hammer'],[290]
+europe,WRT1V.HE,1d,['inverted_hammer'],[287]
+europe,RMS.PA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'rebound', 'inverted_hammer']","[291, 247, 61, 50, 49]"
+europe,IFX.DE,1d,['inverted_hammer'],[130]
+europe,KNEBV.HE,1d,"['inverted_hammer', 'hammer']","[287, 55]"
+europe,NG.L,1d,"['hammer', 'inverted_hammer', 'inverted_hammer', 'piercing_line', 'hammer']","[732, 541, 400, 266, 189]"
+europe,AAL.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'inverted_hammer', 'hammer']","[761, 622, 333, 288, 50]"
+europe,BNR.DE,1d,,
+europe,HAG.DE,1d,"['inverted_hammer', 'inverted_hammer']","[133, 81]"
+europe,GLE.PA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[465, 293, 55]"
+europe,ATCO-B.ST,1d,"['inverted_hammer', 'piercing_line']","[286, 48]"
+europe,SRT.DE,1d,"['hammer', 'inverted_hammer', 'hammer', 'inverted_hammer']","[766, 665, 294, 84]"
+europe,SAB.MC,1d,,
+europe,CS.PA,1d,,
+europe,ENEL.MI,1d,,
+europe,OUT1V.HE,1d,['inverted_hammer'],[145]
+europe,IG.MI,1d,,
+europe,HUH1V.HE,1d,,
+europe,KGF.L,1d,"['inverted_hammer', 'inverted_hammer', 'hammer', 'piercing_line', 'piercing_line']","[602, 209, 182, 131, 48]"
+europe,AZN.L,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer']","[428, 422, 236, 179, 24]"
+europe,KBC.BR,1d,,
+europe,NWG.L,1d,"['engulfing', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[826, 779, 745, 716, 658]"
+europe,SDF.DE,1d,['hammer'],[200]
+europe,DB1.DE,1d,,
+europe,SAN.MC,1d,,
+europe,TEL2-B.ST,1d,,
+europe,MEL.MC,1d,"['engulfing', 'hammer', 'inverted_hammer', 'hammer']","[934, 173, 169, 134]"
+europe,SGL.DE,1d,"['inverted_hammer', 'hammer', 'hammer', 'inverted_hammer', 'hammer']","[293, 292, 210, 185, 135]"
+europe,SWED-A.ST,1d,,
+europe,MUV2.DE,1d,['inverted_hammer'],[291]
+europe,LSEG.L,1d,"['hammer', 'inverted_hammer', 'hammer, engulfing', 'inverted_hammer', 'hammer']","[535, 213, 212, 181, 81]"
+europe,MNDI.L,1d,"['piercing_line', 'hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer']","[160, 62, 58, 23, 11]"
+europe,MC.PA,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[413, 293, 64, 59]"
+europe,GN.CO,1d,"['hammer', 'hammer', 'hammer', 'hammer', 'piercing_line']","[406, 404, 393, 309, 126]"
+europe,ERG.MI,1d,,
+europe,BOL.ST,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'piercing_line']","[455, 286, 284, 48]"
+europe,ENI.MI,1d,,
+europe,QIA.DE,1d,"['hammer', 'piercing_line']","[53, 23]"
+europe,SBRY.L,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'piercing_line']","[946, 761, 709, 399]"
+europe,NOVN.SW,1d,"['inverted_hammer', 'inverted_hammer']","[285, 49]"
+europe,PSON.L,1d,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer', 'hammer', 'engulfing']","[290, 255, 246, 239, 92]"
+europe,FME.DE,1d,['inverted_hammer'],[291]
+europe,DEMANT.CO,1d,"['hammer', 'hammer', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[286, 281, 207, 198, 166]"
+europe,GIL.DE,1d,,
+europe,EQT.ST,1d,['inverted_hammer'],[284]
+europe,TIT.MI,1d,"['inverted_hammer', 'hammer']","[786, 559]"
+europe,SMWH.L,1d,"['inverted_hammer', 'inverted_hammer', 'engulfing', 'inverted_hammer', 'inverted_hammer']","[366, 309, 308, 295, 290]"
+europe,FNTN.DE,1d,,
+europe,SHB-A.ST,1d,,
+europe,EVK.DE,1d,"['inverted_hammer', 'hammer', 'engulfing']","[291, 158, 132]"
+europe,TTE.PA,1d,['inverted_hammer'],[293]
+europe,CPR.MI,1d,['inverted_hammer'],[290]
+europe,KPN.AS,1d,,
+europe,CBK.DE,1d,['inverted_hammer'],[155]
+europe,ELUX-B.ST,1d,"['engulfing', 'hammer', 'engulfing', 'hammer', 'engulfing']","[593, 377, 289, 58, 8]"
+europe,HER.MI,1d,['hammer'],[187]
+europe,WOSG.L,1d,"['inverted_hammer', 'piercing_line', 'inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[602, 348, 319, 316, 227]"
+europe,DG.PA,1d,,
+europe,RRTL.DE,1d,,
+europe,BRBY.L,1d,"['inverted_hammer', 'hammer', 'hammer', 'hammer', 'hammer']","[290, 92, 85, 55, 12]"
+europe,BEI.DE,1d,['inverted_hammer'],[570]
+europe,CLNX.MC,1d,"['hammer', 'inverted_hammer', 'hammer']","[927, 677, 675]"
+europe,URW.PA,1d,,
+europe,ELE.MC,1d,,
+europe,RI.PA,1d,,
+europe,BAS.DE,1d,,
+europe,WPP.L,1d,"['inverted_hammer', 'engulfing', 'inverted_hammer', 'engulfing', 'engulfing']","[224, 171, 146, 141, 79]"
+europe,BARC.L,1d,"['piercing_line', 'hammer']","[653, 63]"
+europe,HM-B.ST,1d,,
+europe,UCB.BR,1d,,
+europe,SGE.L,1d,"['hammer', 'engulfing', 'inverted_hammer', 'hammer', 'hammer']","[458, 306, 180, 136, 134]"
+europe,SY1.DE,1d,"['inverted_hammer', 'inverted_hammer']","[532, 375]"
+europe,NOKIA.HE,1d,,
+europe,LONN.SW,1d,"['inverted_hammer', 'inverted_hammer', 'hammer']","[614, 285, 57]"
+europe,INVE-B.ST,1d,['inverted_hammer'],[286]
+europe,MRO.L,1d,"['engulfing', 'hammer', 'hammer', 'hammer']","[928, 490, 310, 288]"
+europe,SIE.DE,1d,"['inverted_hammer', 'inverted_hammer']","[291, 289]"
+europe,REL.L,1w,"['inverted_hammer', 'hammer']","[41, 29]"
+europe,STLAM.MI,1w,"['hammer', 'inverted_hammer', 'engulfing']","[59, 12, 11]"
+europe,BLND.L,1w,['hammer'],[82]
+europe,ADM.L,1w,,
+europe,ADEN.SW,1w,,
+europe,SAND.ST,1w,['inverted_hammer'],[61]
+europe,ABN.AS,1w,,
+europe,WEIR.L,1w,['hammer'],[4]
+europe,LR.PA,1w,,
+europe,TEN.MI,1w,,
+europe,GLEN.L,1w,['hammer'],[91]
+europe,ATO.PA,1w,"['hammer', 'inverted_hammer', 'hammer', 'hammer', 'inverted_hammer']","[147, 121, 120, 115, 13]"
+europe,NETC.CO,1w,['hammer'],[49]
+europe,SASA.IS,1w,['hammer'],[70]
+europe,HEN3.DE,1w,,
+europe,ALK-B.CO,1w,"['inverted_hammer', 'hammer', 'hammer']","[182, 181, 65]"
+europe,SHEL.L,1w,"['hammer', 'inverted_hammer']","[91, 61]"
+europe,NTGY.MC,1w,,
+europe,IMI.L,1w,,
+europe,GET.PA,1w,,
+europe,KER.PA,1w,,
+europe,ML.PA,1w,,
+europe,INGA.AS,1w,,
+europe,SMT.L,1w,,
+europe,CARL-B.CO,1w,,
+europe,MT.AS,1w,,
+europe,VOLV-B.ST,1w,['inverted_hammer'],[61]
+europe,WKL.AS,1w,,
+europe,ACS.MC,1w,,
+europe,LAND.L,1w,,
+europe,HOLN.SW,1w,"['inverted_hammer', 'inverted_hammer']","[61, 13]"
+europe,ALV.DE,1w,,
+europe,HO.PA,1w,,
+europe,BESI.AS,1w,['inverted_hammer'],[61]
+europe,PSM.DE,1w,,
+europe,TEMN.SW,1w,['inverted_hammer'],[61]
+europe,BAYN.DE,1w,['hammer'],[80]
+europe,DBK.DE,1w,,
+europe,BMW.DE,1w,,
+europe,DIA.MI,1w,,
+europe,PUM.DE,1w,['inverted_hammer'],[61]
+europe,GRF.MC,1w,['inverted_hammer'],[11]
+europe,ELISA.HE,1w,['hammer'],[19]
+europe,SCMN.SW,1w,,
+europe,LDO.MI,1w,,
+europe,IMB.L,1w,"['hammer', 'hammer', 'engulfing']","[158, 7, 6]"
+europe,RR.L,1w,,
+europe,LATO-B.ST,1w,"['inverted_hammer', 'inverted_hammer']","[61, 13]"
+europe,LIN.DE,1w,['hammer'],[26]
+europe,TATE.L,1w,"['inverted_hammer', 'hammer', 'hammer']","[153, 63, 13]"
+europe,VIV.PA,1w,"['inverted_hammer', 'inverted_hammer']","[27, 11]"
+europe,III.L,1w,['hammer'],[27]
+europe,AF.PA,1w,"['hammer', 'hammer', 'inverted_hammer']","[141, 137, 117]"
+europe,MAERSK-B.CO,1w,,
+europe,PRU.L,1w,"['inverted_hammer', 'hammer']","[113, 91]"
+europe,HEI.DE,1w,['inverted_hammer'],[13]
+europe,REC.MI,1w,,
+europe,JEN.DE,1w,['inverted_hammer'],[61]
+europe,CABK.MC,1w,,
+europe,NESN.SW,1w,,
+europe,TW.L,1w,"['hammer', 'inverted_hammer', 'hammer']","[81, 64, 40]"
+europe,STMPA.PA,1w,['inverted_hammer'],[96]
+europe,PKN.WA,1w,,
+europe,ANTO.L,1w,,
+europe,BA.L,1w,,
+europe,SW.PA,1w,,
+europe,JMAT.L,1w,"['hammer', 'inverted_hammer']","[158, 104]"
+europe,THYAO.IS,1w,,
+europe,IAG.L,1w,"['inverted_hammer', 'engulfing']","[13, 11]"
+europe,ABBN.SW,1w,['inverted_hammer'],[61]
+europe,RNO.PA,1w,,
+europe,PHIA.AS,1w,['inverted_hammer'],[61]
+europe,SSAB-A.ST,1w,,
+europe,SU.PA,1w,,
+europe,SINCH.ST,1w,,
+europe,BT-A.L,1w,['inverted_hammer'],[146]
+europe,AENA.MC,1w,,
+europe,MONC.MI,1w,,
+europe,LEG.DE,1w,,
+europe,GSK.L,1w,,
+europe,DHER.DE,1w,"['engulfing', 'engulfing', 'inverted_hammer']","[70, 61, 13]"
+europe,ASML.AS,1w,,
+europe,ISS.CO,1w,,
+europe,KINV-B.ST,1w,"['hammer', 'hammer', 'hammer']","[91, 16, 15]"
+europe,AMS.MC,1w,['inverted_hammer'],[11]
+europe,TRV.DE,1w,['inverted_hammer'],[37]
+europe,ACA.PA,1w,,
+europe,ILU.F,1w,['engulfing'],[64]
+europe,HLMA.L,1w,,
+europe,RS1.L,1w,['engulfing'],[59]
+europe,TSCO.L,1w,,
+europe,COLO-B.CO,1w,['engulfing'],[3]
+europe,CAP.PA,1w,['inverted_hammer'],[61]
+europe,FER.MC,1w,,
+europe,SCA-B.ST,1w,['inverted_hammer'],[61]
+europe,COFA.PA,1w,,
+europe,ABF.L,1w,['engulfing'],[90]
+europe,KESKOA.HE,1w,,
+europe,ROCK-B.CO,1w,['inverted_hammer'],[13]
+europe,UPM.HE,1w,['inverted_hammer'],[61]
+europe,LGEN.L,1w,,
+europe,BAER.SW,1w,['inverted_hammer'],[61]
+europe,COLR.BR,1w,,
+europe,GEBN.SW,1w,,
+europe,BNP.PA,1w,,
+europe,CA.PA,1w,,
+europe,EVD.DE,1w,,
+europe,MGNS.L,1w,,
+europe,STERV.HE,1w,['inverted_hammer'],[61]
+europe,SIKA.SW,1w,"['inverted_hammer', 'inverted_hammer', 'inverted_hammer']","[96, 61, 13]"
+europe,AZA.ST,1w,,
+europe,TREL-B.ST,1w,['inverted_hammer'],[61]
+europe,UNI.MI,1w,,
+europe,ZAL.DE,1w,"['inverted_hammer', 'inverted_hammer', 'engulfing']","[126, 30, 15]"
+europe,TELIA.ST,1w,,
+europe,MB.MI,1w,,
+europe,ZURN.SW,1w,,
+europe,ABI.BR,1w,,
+europe,NIBE-B.ST,1w,['inverted_hammer'],[61]
+europe,RIO.L,1w,,
+europe,VNA.DE,1w,,
+europe,EDEN.PA,1w,['inverted_hammer'],[20]
+europe,TPK.L,1w,"['inverted_hammer', 'engulfing']","[79, 59]"
+europe,SGO.PA,1w,['inverted_hammer'],[13]
+europe,VOD.L,1w,,
+europe,FRE.DE,1w,['hammer'],[5]
+europe,DTE.DE,1w,,
+europe,MRK.DE,1w,['inverted_hammer'],[61]
+europe,ITX.MC,1w,,
+europe,BHP.L,1w,['inverted_hammer'],[117]
+europe,LLOY.L,1w,,
+europe,IMCD.AS,1w,,
+europe,IHG.L,1w,,
+europe,CPG.L,1w,,
+europe,AIXA.DE,1w,['hammer'],[91]
+europe,LHA.DE,1w,,
+europe,ASM.AS,1w,['hammer'],[65]
+europe,ATCO-A.ST,1w,,
+europe,BOSS.DE,1w,,
+europe,METSO.HE,1w,['inverted_hammer'],[61]
+europe,WTB.L,1w,"['inverted_hammer', 'engulfing']","[117, 61]"
+europe,FRES.L,1w,"['hammer', 'hammer']","[119, 116]"
+europe,ISP.MI,1w,['inverted_hammer'],[13]
+europe,NOVO-B.CO,1w,"['inverted_hammer', 'inverted_hammer']","[61, 59]"
+europe,PRX.AS,1w,['inverted_hammer'],[11]
+europe,ASSA-B.ST,1w,,
+europe,PST.MI,1w,,
+europe,COL.MC,1w,,
+europe,SPX.L,1w,,
+europe,CRDA.L,1w,"['inverted_hammer', 'engulfing']","[139, 42]"
+europe,NDA-FI.HE,1w,,
+europe,VWS.CO,1w,"['engulfing', 'hammer', 'hammer', 'inverted_hammer']","[191, 93, 82, 61]"
+europe,SDR.L,1w,['inverted_hammer'],[139]
+europe,IPN.PA,1w,,
+europe,TRYG.CO,1w,,
+europe,MTX.DE,1w,"['inverted_hammer', 'inverted_hammer']","[61, 11]"
+europe,FBK.MI,1w,,
+europe,TKA.DE,1w,['inverted_hammer'],[11]
+europe,DGE.L,1w,"['inverted_hammer', 'engulfing', 'inverted_hammer', 'hammer', 'hammer']","[62, 61, 50, 26, 11]"
+europe,STAN.L,1w,,
+europe,WLN.PA,1w,"['hammer', 'engulfing', 'hammer', 'engulfing']","[141, 8, 4, 3]"
+europe,PSN.L,1w,"['inverted_hammer', 'engulfing', 'inverted_hammer', 'engulfing']","[146, 79, 11, 10]"
+europe,BATS.L,1w,,
+europe,RAA.DE,1w,,
+europe,G.MI,1w,,
+europe,OR.PA,1w,,
+europe,AC.PA,1w,,
+europe,UTG.L,1w,"['engulfing', 'piercing_line']","[37, 33]"
+europe,NDA-SE.ST,1w,,
+europe,VOW3.DE,1w,,
+europe,BAMI.MI,1w,,
+europe,SAGA-B.ST,1w,['hammer'],[16]
+europe,RHM.DE,1w,['inverted_hammer'],[28]
+europe,BP.L,1w,"['inverted_hammer', 'engulfing']","[96, 90]"
+europe,CNA.L,1w,,
+europe,EL.PA,1w,['inverted_hammer'],[14]
+europe,DSV.CO,1w,['inverted_hammer'],[61]
+europe,ALO.PA,1w,"['inverted_hammer', 'hammer', 'hammer', 'engulfing', 'inverted_hammer']","[139, 137, 132, 130, 7]"
+europe,ULVR.L,1w,,
+europe,ORSTED.CO,1w,"['inverted_hammer', 'inverted_hammer']","[39, 38]"
+europe,IBE.MC,1w,,
+europe,BPE.MI,1w,,
+europe,EXPN.L,1w,['inverted_hammer'],[168]
+europe,AIR.PA,1w,"['inverted_hammer', 'inverted_hammer']","[61, 13]"
+europe,BAVA.CO,1w,,
+europe,HSBA.L,1w,,
+europe,ALFA.ST,1w,['inverted_hammer'],[61]
+europe,KCR.HE,1w,,
+europe,RWE.DE,1w,,
+europe,SAN.PA,1w,,
+europe,ENGI.PA,1w,,
+europe,WCH.DE,1w,,
+europe,VIE.PA,1w,,
+europe,AALB.AS,1w,,
+europe,NXT.L,1w,,
+europe,KEMIRA.HE,1w,['inverted_hammer'],[61]
+europe,TEF.MC,1w,,
+europe,P911.DE,1w,,
+europe,EOAN.DE,1w,,
+europe,AUTO.L,1w,"['hammer', 'hammer']","[26, 22]"
+europe,SRG.MI,1w,,
+europe,ERIC-B.ST,1w,['inverted_hammer'],[61]
+europe,SEB-A.ST,1w,,
+europe,G1A.DE,1w,,
+europe,AD.AS,1w,,
+europe,BN.PA,1w,,
+europe,SKF-B.ST,1w,['inverted_hammer'],[61]
+europe,KGH.L,1w,,
+europe,BAB.L,1w,,
+europe,ORA.PA,1w,,
+europe,HIK.L,1w,['hammer'],[132]
+europe,NEXI.MI,1w,,
+europe,MKS.L,1w,,
+europe,MAP.MC,1w,,
+europe,HEXA-B.ST,1w,['inverted_hammer'],[61]
+europe,SPM.MI,1w,,
+europe,SGRO.L,1w,,
+europe,FORTUM.HE,1w,,
+europe,AZM.MI,1w,,
+europe,TEP.PA,1w,,
+europe,AV.L,1w,,
+europe,CRH.L,1w,,
+europe,WHR.L,1w,['inverted_hammer'],[122]
+europe,MBG.DE,1w,,
+europe,DCC.L,1w,,
+europe,JD.L,1w,"['hammer', 'hammer']","[125, 62]"
+europe,TRN.MI,1w,,
+europe,SAP.DE,1w,"['hammer', 'hammer']","[20, 16]"
+europe,ABBV.SW,1w,,
+europe,SGSN.SW,1w,['inverted_hammer'],[61]
+europe,ADS.DE,1w,['inverted_hammer'],[61]
+europe,HMSO.L,1w,,
+europe,UCG.MI,1w,,
+europe,WRT1V.HE,1w,['inverted_hammer'],[61]
+europe,RMS.PA,1w,"['inverted_hammer', 'inverted_hammer']","[13, 11]"
+europe,IFX.DE,1w,,
+europe,KNEBV.HE,1w,,
+europe,NG.L,1w,"['hammer', 'hammer']","[106, 104]"
+europe,AAL.L,1w,,
+europe,BNR.DE,1w,,
+europe,HAG.DE,1w,,
+europe,GLE.PA,1w,['inverted_hammer'],[96]
+europe,ATCO-B.ST,1w,,
+europe,SRT.DE,1w,['inverted_hammer'],[108]
+europe,SAB.MC,1w,,
+europe,CS.PA,1w,,
+europe,ENEL.MI,1w,,
+europe,OUT1V.HE,1w,,
+europe,IG.MI,1w,,
+europe,HUH1V.HE,1w,['inverted_hammer'],[61]
+europe,KGF.L,1w,['inverted_hammer'],[11]
+europe,AZN.L,1w,,
+europe,KBC.BR,1w,,
+europe,NWG.L,1w,,
+europe,SDF.DE,1w,,
+europe,DB1.DE,1w,,
+europe,SAN.MC,1w,,
+europe,TEL2-B.ST,1w,,
+europe,MEL.MC,1w,,
+europe,SGL.DE,1w,"['engulfing', 'engulfing', 'engulfing']","[136, 89, 71]"
+europe,SWED-A.ST,1w,,
+europe,MUV2.DE,1w,['inverted_hammer'],[3]
+europe,LSEG.L,1w,,
+europe,MNDI.L,1w,['hammer'],[163]
+europe,MC.PA,1w,['inverted_hammer'],[14]
+europe,GN.CO,1w,"['engulfing', 'hammer']","[191, 141]"
+europe,ERG.MI,1w,,
+europe,BOL.ST,1w,['inverted_hammer'],[61]
+europe,ENI.MI,1w,,
+europe,QIA.DE,1w,,
+europe,SBRY.L,1w,['hammer'],[82]
+europe,NOVN.SW,1w,,
+europe,PSON.L,1w,,
+europe,FME.DE,1w,,
+europe,DEMANT.CO,1w,,
+europe,GIL.DE,1w,,
+europe,EQT.ST,1w,,
+europe,TIT.MI,1w,,
+europe,SMWH.L,1w,"['inverted_hammer', 'hammer', 'hammer']","[61, 59, 40]"
+europe,FNTN.DE,1w,,
+europe,SHB-A.ST,1w,,
+europe,EVK.DE,1w,,
+europe,TTE.PA,1w,,
+europe,CPR.MI,1w,['inverted_hammer'],[70]
+europe,KPN.AS,1w,,
+europe,CBK.DE,1w,,
+europe,ELUX-B.ST,1w,,
+europe,HER.MI,1w,,
+europe,WOSG.L,1w,['engulfing'],[59]
+europe,DG.PA,1w,,
+europe,RRTL.DE,1w,,
+europe,BRBY.L,1w,"['hammer', 'hammer', 'hammer', 'hammer', 'inverted_hammer']","[132, 103, 101, 91, 13]"
+europe,BEI.DE,1w,,
+europe,CLNX.MC,1w,,
+europe,URW.PA,1w,,
+europe,ELE.MC,1w,,
+europe,RI.PA,1w,['hammer'],[11]
+europe,BAS.DE,1w,,
+europe,WPP.L,1w,"['hammer', 'hammer', 'inverted_hammer', 'hammer', 'hammer']","[141, 137, 96, 43, 31]"
+europe,BARC.L,1w,"['inverted_hammer', 'inverted_hammer', 'piercing_line']","[168, 13, 11]"
+europe,HM-B.ST,1w,,
+europe,UCB.BR,1w,,
+europe,SGE.L,1w,,
+europe,SY1.DE,1w,,
+europe,NOKIA.HE,1w,,
+europe,LONN.SW,1w,,
+europe,INVE-B.ST,1w,,
+europe,MRO.L,1w,['inverted_hammer'],[13]
+europe,SIE.DE,1w,['inverted_hammer'],[13]
