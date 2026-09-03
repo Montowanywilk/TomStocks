@@ -1,0 +1,10 @@
+{
+  "finished_at": "2026-09-03 11:39:49 UTC",
+  "interval": "1week",
+  "signal_rows": 1692,
+  "markets": {
+    "sp500": 948,
+    "crypto": 130,
+    "europe": 614
+  }
+}
